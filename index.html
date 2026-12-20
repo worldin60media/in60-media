@@ -1,0 +1,78 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#0b0c0e">
+  <meta name="description" content="The IN 60 network: global news, fresh perspectives and the stories behind the headlines, one short video at a time.">
+  <title>WORLD IN 60 — The world, in focus.</title>
+  <link rel="icon" href="assets/world-logo.webp">
+  <link rel="stylesheet" href="style.css">
+  <script defer src="app.js"></script>
+</head>
+<body>
+<a class="skip" href="#library">Skip to video library</a>
+<header class="header" id="top">
+  <div class="wrap masthead">
+    <a class="brand" href="#top" aria-label="WORLD IN 60 home">
+      <img src="assets/world-logo.webp" alt="WORLD IN 60">
+      <span class="brand-divider"></span><span class="brand-copy">THE IN 60<br>NETWORK</span>
+    </a>
+    <nav class="mainnav" aria-label="Primary navigation">
+      <a href="#library" data-nav="All">Latest</a><a href="#library" data-nav="World">World</a><a href="#library" data-nav="Money">Money</a><a href="#library" data-nav="Tech">Tech</a><a href="#network">All series</a>
+    </nav>
+    <button class="search-trigger" aria-label="Search videos"><span class="magnifier"></span><span class="search-label">Search</span></button>
+  </div>
+</header>
+<main>
+  <section class="hero wrap" aria-label="Featured video">
+    <div class="hero-image"></div>
+    <div class="hero-content">
+      <div class="eyebrow"><span></span> WORLD IN 60</div>
+      <h1>The world.<br>In <em>focus.</em></h1>
+      <p>Global news, big ideas and the stories behind the headlines — explained one short video at a time.</p>
+      <div class="hero-actions">
+        <button class="primary" data-watch="world-1219"><span class="play-triangle"></span> Watch latest briefing</button>
+        <a class="secondary" href="#library">Explore videos</a>
+      </div>
+      <div class="feature-meta"><span>DECEMBER 19, 2026</span><span class="dot"></span><span>0:47</span></div>
+    </div>
+    <div class="hero-note"><span class="gold-line"></span> YOUR WINDOW TO THE WORLD</div>
+  </section>
+  <section class="wrap library" id="library" aria-labelledby="library-title">
+    <div class="section-heading">
+      <div><div class="kicker">WATCH &amp; LEARN</div><h2 id="library-title">Latest videos</h2></div>
+      <label class="search-input" for="search"><span class="magnifier"></span><input id="search" type="search" placeholder="Search videos" autocomplete="off"></label>
+    </div>
+    <div class="filter-row" id="filters" aria-label="Filter by series"></div>
+    <div id="results-info" class="results-info" aria-live="polite"></div>
+    <div id="video-grid" class="video-grid"></div>
+    <div class="empty" id="empty" hidden><h3>No videos found</h3><p id="empty-message">Try searching for a different topic.</p><button class="secondary" id="reset-filter">View all videos</button></div>
+  </section>
+  <section class="network" id="network" aria-labelledby="network-title">
+    <div class="wrap">
+      <div class="section-heading"><div><div class="kicker">ONE NETWORK. EIGHT PERSPECTIVES.</div><h2 id="network-title">Explore the IN 60 series</h2></div><p class="section-intro">Find the stories that matter to you.</p></div>
+      <div class="series-grid" id="series-grid"></div>
+    </div>
+  </section>
+  <section class="wrap about" aria-labelledby="about-title">
+    <div class="about-mark"><img src="assets/world-logo.webp" alt="WORLD IN 60 logo"></div>
+    <div><div class="kicker">ABOUT IN 60</div><h2 id="about-title">Stay curious. Stay informed.</h2><p>IN 60 brings together short-form journalism and educational storytelling. From world events to the science shaping tomorrow, each series is designed to make complex subjects more approachable.</p><a href="#library" class="secondary">Start watching</a></div>
+  </section>
+</main>
+<footer class="footer">
+  <div class="wrap footer-row">
+    <a class="footer-brand" href="#top"><img src="assets/world-logo.webp" alt="WORLD IN 60"></a>
+    <div><strong>THE IN 60 NETWORK</strong><p>News and education in short-form video.</p></div>
+    <div class="foot-links"><a href="#library">Videos</a><a href="#network">Series</a><a href="#top">Back to top</a></div>
+  </div>
+  <div class="wrap foot-bottom"><span>© 2026 IN 60 Network</span><span>Official social channels to be announced.</span></div>
+</footer>
+<dialog id="watch-dialog" class="watch-dialog" aria-labelledby="player-title">
+  <div class="dialog-hd"><div><div class="kicker" id="player-series"></div><h2 id="player-title"></h2></div><button class="close-button" id="close-player" aria-label="Close video">×</button></div>
+  <div class="player-area"><video id="player" controls playsinline preload="metadata"></video></div>
+  <div class="dialog-info"><div><p id="player-description"></p><span id="player-meta"></span></div><button class="secondary small" id="share-video">Copy link</button></div>
+  <p class="player-status" id="player-status" role="status"></p>
+</dialog>
+</body>
+</html>

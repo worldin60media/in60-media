@@ -1,0 +1,94 @@
+const series = [
+  {name:'World',color:'#D4AF37',text:'Daily global news and international affairs.'},
+  {name:'Health',color:'#34D399',text:'Health, wellness and prevention.'},
+  {name:'History',color:'#C78E50',text:'The past and the forces that shaped today.'},
+  {name:'Money',color:'#E5BC54',text:'Finance, business and the economy.'},
+  {name:'Tech',color:'#60A5FA',text:'AI, innovation and the future of work.'},
+  {name:'Science',color:'#A78BFA',text:'Discoveries, nature and how things work.'},
+  {name:'Africa',color:'#F59A42',text:'The people, stories and future of Africa.'},
+  {name:'Mind',color:'#F472B6',text:'Psychology, thinking and human behavior.'}
+];
+const videos = [
+ {id:'world-1219',category:'World',title:'World news briefing — Dec 19',description:'Four international developments covering North Korea, Lebanon, Gaza and France.',date:'Dec 19, 2026',duration:'0:47',lang:'English'},
+ {id:'science-sun',category:'Science',title:'If the Sun disappeared, you wouldn’t know for 8 minutes',description:'A science thought experiment about light, gravity and Earth’s survival.',date:'Dec 19, 2026',duration:'0:50',lang:'English'},
+ {id:'world-1218',category:'World',title:'World news briefing — Dec 18',description:'A quick roundup of international developments.',date:'Dec 18, 2026',duration:'0:49',lang:'English'},
+ {id:'tech-ai',category:'Tech',title:'Is AI coming for your job?',description:'What AI exposure means for workers and the future of work.',date:'Dec 18, 2026',duration:'0:58',lang:'English'},
+ {id:'oil-medicine',category:'Science',title:'From petroleum to medicine',description:'How petroleum-derived materials can play a role in pharmaceutical production.',date:'Dec 17, 2026',duration:'0:57',lang:'English'},
+ {id:'money-creation',category:'Money',title:'Where does money come from?',description:'An illustrated explainer on banks, lending and money creation.',date:'Dec 17, 2026',duration:'0:48',lang:'English'},
+ {id:'eco',category:'Africa',extra:['Money'],title:"L’ECO : une nouvelle monnaie africaine ?",description:'Les enjeux de la monnaie commune et de la souveraineté en Afrique de l’Ouest.',date:'Dec 16, 2026',duration:'1:40',lang:'Français'},
+ {id:'world-1216',category:'World',title:'World news briefing — Dec 16',description:'A look back at the global news briefing from December 16.',date:'Dec 16, 2026',duration:'1:00',lang:'English'}
+];
+const $ = id => document.getElementById(id);
+let active = 'All';
+const search = $('search'), grid = $('video-grid'), dialog = $('watch-dialog'), player = $('player');
+const matchingCategory = (video, category) => category === 'All' || video.category === category || (video.extra || []).includes(category);
+function renderFilters() {
+  $('filters').innerHTML = ['All',...series.map(s=>s.name)].map(name=>'<button class="filter'+(active===name?' active':'')+'" data-filter="'+name+'" aria-pressed="'+(active===name)+'">'+(name==='All'?'All videos':name)+'</button>').join('');
+}
+function renderVideos() {
+  const q=search.value.trim().toLowerCase();
+  const filtered=videos.filter(v=>matchingCategory(v,active)&&(!q||[v.title,v.category,v.description,v.date,v.lang,...(v.extra||[])].join(' ').toLowerCase().includes(q)));
+  $('results-info').textContent=filtered.length+' '+(filtered.length===1?'video':'videos')+(active==='All'?'':' · '+active+' IN 60');
+  grid.innerHTML=filtered.map(v=>{
+    const c=series.find(s=>s.name===v.category);
+    return '<button class="video-card" data-watch="'+v.id+'" style="--series-color:'+c.color+'" aria-label="Watch '+v.title.replaceAll('"','&quot;')+'"><div class="thumb"><img loading="lazy" alt="" src="assets/'+v.id+'-thumb.webp"><span class="play-circle"><span class="play-triangle"></span></span><span class="duration">'+v.duration+'</span></div><div class="card-body"><div class="card-meta"><span class="cat">'+v.category+' IN 60</span><span class="dot"></span><span>'+v.date+'</span></div><h3>'+v.title+'</h3><p>'+v.description+'</p>'+(v.lang==='English'?'':'<span class="language">'+v.lang+'</span>')+'</div></button>';
+  }).join('');
+  $('empty').hidden=filtered.length>0;
+  $('empty-message').textContent=q?'Try a different search or explore all videos.':'There are no published '+active+' episodes in this collection yet. Explore the other IN 60 series.';
+}
+function chooseCategory(c,scroll=false){
+  active=c;search.value='';renderFilters();renderVideos();
+  document.querySelectorAll('[data-nav]').forEach(a=>a.classList.toggle('active',a.dataset.nav===c));
+  if(scroll) $('library').scrollIntoView({behavior:'smooth'});
+}
+$('series-grid').innerHTML=series.map(s=>{
+  const n=videos.filter(v=>matchingCategory(v,s.name)).length;
+  return '<button class="series-card" data-series="'+s.name+'" style="--series-color:'+s.color+'"><img src="assets/'+s.name.toLowerCase()+'-logo.webp" alt=""><h3>'+s.name.toUpperCase()+' IN 60</h3><p>'+s.text+'</p><span>'+(n?n+' '+(n===1?'episode':'episodes'):'Coming soon')+'</span></button>';
+}).join('');
+let current=null;
+let previousFocus=null;
+function openVideo(id,updateHash=true) {
+  const v=videos.find(v=>v.id===id); if(!v) return;
+  previousFocus=document.activeElement;
+  current=v;
+  $('player-series').textContent=v.category.toUpperCase()+' IN 60';
+  $('player-title').textContent=v.title;
+  $('player-description').textContent=v.description;
+  $('player-meta').textContent=v.date+' • '+v.duration+' • '+v.lang;
+  $('player-status').textContent='';
+  player.poster='assets/'+v.id+'-poster.webp';
+  player.src='assets/'+v.id+'.mp4';
+  if(!dialog.open) dialog.showModal();
+  document.body.style.overflow='hidden';
+  if(updateHash) history.replaceState(null,'','#watch='+v.id);
+}
+function closePlayer(){ if(dialog.open) dialog.close(); }
+dialog.addEventListener('close',()=>{
+  player.pause();player.removeAttribute('src');player.load();current=null;
+  document.body.style.overflow='';
+  if(location.hash.startsWith('#watch=')) history.replaceState(null,'','#library');
+  previousFocus?.focus({preventScroll:true});
+});
+dialog.addEventListener('click',e=>{if(e.target===dialog) closePlayer()});
+$('close-player').addEventListener('click',closePlayer);
+$('share-video').addEventListener('click',async()=>{
+ if(!current) return;
+ const link=new URL(location.href);link.hash='watch='+current.id;
+ try{await navigator.clipboard.writeText(link.href);$('player-status').textContent='Video link copied.'}
+ catch{ $('player-status').textContent='Copy the link from your browser address bar.'; }
+});
+player.addEventListener('error',()=>{if(current)$('player-status').textContent='The video could not load. Please close and reopen it.'});
+document.addEventListener('click',e=>{
+ const button=e.target.closest('[data-watch],[data-filter],[data-series],[data-nav],.search-trigger');
+ if(!button)return;
+ if(button.dataset.watch){openVideo(button.dataset.watch);return}
+ if(button.dataset.filter){chooseCategory(button.dataset.filter);return}
+ if(button.dataset.series){chooseCategory(button.dataset.series,true);return}
+ if(button.dataset.nav){e.preventDefault();chooseCategory(button.dataset.nav,true);return}
+ if(button.classList.contains('search-trigger')){$('library').scrollIntoView({behavior:'smooth'});search.focus({preventScroll:true})}
+});
+$('reset-filter').addEventListener('click',()=>chooseCategory('All'));
+search.addEventListener('input',renderVideos);
+function handleHash(){const value=location.hash;if(value.startsWith('#watch='))openVideo(value.slice(7),false);}
+window.addEventListener('hashchange',handleHash);
+chooseCategory('All');handleHash();
