@@ -9,6 +9,8 @@ const series = [
   {name:'Mind',color:'#F472B6',text:'Psychology, thinking and human behavior.'}
 ];
 const videos = [
+ {id:'world-20261220',category:'World',title:'World news briefing — Dec 20',description:'Four international developments from Syria, France, the Middle East and Australia. Original illustrations and AI-assisted narration.',date:'Dec 20, 2026',duration:'0:58',lang:'English'},
+ {id:'mind-20261220',category:'Mind',title:'Why we overthink when we care about someone',description:'Understand rumination, worry and how to separate facts from assumptions. General educational information, not diagnosis.',date:'Dec 20, 2026',duration:'0:53',lang:'English'},
  {id:'world-1219',category:'World',title:'World news briefing — Dec 19',description:'Four international developments covering North Korea, Lebanon, Gaza and France.',date:'Dec 19, 2026',duration:'0:47',lang:'English'},
  {id:'science-sun',category:'Science',title:'If the Sun disappeared, you wouldn’t know for 8 minutes',description:'A science thought experiment about light, gravity and Earth’s survival.',date:'Dec 19, 2026',duration:'0:50',lang:'English'},
  {id:'world-1218',category:'World',title:'World news briefing — Dec 18',description:'A quick roundup of international developments.',date:'Dec 18, 2026',duration:'0:49',lang:'English'},
