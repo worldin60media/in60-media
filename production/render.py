@@ -115,7 +115,7 @@ def render(manifest_path,logo,intro,out,allow_local_tts):
         final.replace(out)
         (p/'thumbnail.webp').replace(out.with_suffix('.webp'))
         receipt={'duration':duration,'width':W,'height':H,'audio_channels':2,'mean_volume_db':float(mean.group(1)),'voice':'local synthetic fallback' if any(not s.get('audio') for s in m['scenes']) else 'supplied narration','title':m.get('title'),'sources':m['sources']}
-        out.with_suffix('.json').write_text(json.dumps(receipt,indent=2))
+        out.with_suffix('.qa.json').write_text(json.dumps(receipt,indent=2))
         print(json.dumps(receipt))
 if __name__=='__main__':
     p=argparse.ArgumentParser(description=__doc__);p.add_argument('manifest',type=Path);p.add_argument('--logo',type=Path,required=True);p.add_argument('--intro',type=Path);p.add_argument('--output',type=Path,required=True);p.add_argument('--allow-local-tts',action='store_true');a=p.parse_args();render(a.manifest,a.logo,a.intro,a.output,a.allow_local_tts)
