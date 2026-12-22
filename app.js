@@ -9,6 +9,8 @@ const series = [
   {name:'Mind',color:'#F472B6',text:'Psychology, thinking and human behavior.'}
 ];
 const videos = [
+ {"id":"world-20261222","category":"World","title":"World news briefing — Dec 22","description":"Four international developments: UN leadership, U.S.–South Korea talks, Nigeria–Niger crossings and Ukraine power cuts. Original illustrations and AI-assisted narration.","date":"Dec 22, 2026","duration":"0:50","lang":"English"},
+ {"id":"health-20261222","category":"Health","title":"High blood pressure: the silent danger","description":"Why hypertension often goes unnoticed, its long-term risks and what can help manage it. General health education, not individual medical advice.","date":"Dec 22, 2026","duration":"0:47","lang":"English"},
  {id:'world-20261220',category:'World',title:'World news briefing — Dec 20',description:'Four international developments from Syria, France, the Middle East and Australia. Original illustrations and AI-assisted narration.',date:'Dec 20, 2026',duration:'0:58',lang:'English'},
  {id:'mind-20261220',category:'Mind',title:'Why we overthink when we care about someone',description:'Understand rumination, worry and how to separate facts from assumptions. General educational information, not diagnosis.',date:'Dec 20, 2026',duration:'0:53',lang:'English'},
  {id:'world-1219',category:'World',title:'World news briefing — Dec 19',description:'Four international developments covering North Korea, Lebanon, Gaza and France.',date:'Dec 19, 2026',duration:'0:47',lang:'English'},
@@ -94,3 +96,4 @@ search.addEventListener('input',renderVideos);
 function handleHash(){const value=location.hash;if(value.startsWith('#watch='))openVideo(value.slice(7),false);}
 window.addEventListener('hashchange',handleHash);
 chooseCategory('All');handleHash();
+

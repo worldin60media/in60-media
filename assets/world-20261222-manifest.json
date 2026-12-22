@@ -1,0 +1,68 @@
+{
+  "title": "World news briefing \u2014 December 22, 2026",
+  "series": "World",
+  "date": "DECEMBER 22, 2026",
+  "episode_id": "world-20261222",
+  "language": "English",
+  "sources": [
+    "https://www.reuters.com/world/china/un-security-council-recommends-insider-caretaker-leader-after-deadlock-2026-12-21/",
+    "https://www.reuters.com/world/asia-pacific/south-korea-us-resume-nuclear-submarine-talks-after-summit-seoul-official-says-2026-12-22/",
+    "https://www.reuters.com/world/africa/nigeria-shuts-some-niger-border-crossings-over-refugee-influx-2026-12-22/",
+    "https://www.reuters.com/world/russian-strikes-cause-power-cuts-across-ukraine-2026-12-21/"
+  ],
+  "disclosure": "Original conceptual illustrations and AI-assisted narration, not actual footage. Health episode is general education.",
+  "hashtags": "#WorldIn60 #WorldNews #NewsRecap #CurrentAffairs #IN60Media #Shorts",
+  "scenes": [
+    {
+      "headline": "UN leadership deadlock",
+      "caption": "Catherine Pollard recommended as caretaker; approval pending.",
+      "visual_label": "UNITED NATIONS",
+      "narration": "Four global developments this December twenty-second. The United Nations Security Council has recommended Catherine Pollard as temporary leader after failing to agree on a permanent successor.",
+      "visual": "world_0.png",
+      "audio": "world_0.wav"
+    },
+    {
+      "headline": "US\u2013South Korea talks",
+      "caption": "Security discussions set to resume, according to Seoul official.",
+      "visual_label": "DIPLOMACY",
+      "narration": "In South Korea, a senior official says security negotiations with the United States are set to resume, including talks on nuclear-powered submarines.",
+      "visual": "world_1.png",
+      "audio": "world_1.wav"
+    },
+    {
+      "headline": "Nigeria closes crossings",
+      "caption": "Selected border crossings with Niger ordered closed.",
+      "visual_label": "WEST AFRICA",
+      "narration": "In Africa, Nigeria has ordered selected crossings with Niger closed as people expelled from Niger arrive in the country's northeast. Officials say diplomatic talks are underway.",
+      "visual": "world_2.png",
+      "audio": "world_2.wav"
+    },
+    {
+      "headline": "Ukraine power cuts",
+      "caption": "Strikes disrupt electricity; Kyiv seeks more imports.",
+      "visual_label": "EUROPE",
+      "narration": "Russian strikes have disrupted electricity across several Ukrainian regions. President Zelensky called for increased electricity imports. Stay informed. This is World in Sixty.",
+      "visual": "world_3.png",
+      "audio": "world_3.wav"
+    }
+  ],
+  "source_verification": "2026-12-22",
+  "duration_seconds": 50.1757,
+  "technical_validation": {
+    "duration": 50.1757,
+    "width": 720,
+    "height": 1280,
+    "audio_channels": 2,
+    "mean_volume_db": -20.4,
+    "voice": "supplied narration",
+    "title": "World news briefing \u2014 December 22, 2026",
+    "sources": [
+      "https://www.reuters.com/world/china/un-security-council-recommends-insider-caretaker-leader-after-deadlock-2026-12-21/",
+      "https://www.reuters.com/world/asia-pacific/south-korea-us-resume-nuclear-submarine-talks-after-summit-seoul-official-says-2026-12-22/",
+      "https://www.reuters.com/world/africa/nigeria-shuts-some-niger-border-crossings-over-refugee-influx-2026-12-22/",
+      "https://www.reuters.com/world/russian-strikes-cause-power-cuts-across-ukraine-2026-12-21/"
+    ]
+  },
+  "narration_model": "AI-assisted natural voice, Charon",
+  "production_notes": "Original branded intro with audio, conceptual illustrations with moving camera and readable scene captions; no actual event footage. No generative-video credits."
+}

@@ -1,0 +1,66 @@
+{
+  "title": "High blood pressure: the silent danger",
+  "series": "Health",
+  "date": "DECEMBER 22, 2026",
+  "episode_id": "health-20261222",
+  "language": "English",
+  "sources": [
+    "https://www.cdc.gov/high-blood-pressure/about/index.html",
+    "https://www.cdc.gov/high-blood-pressure/living-with/index.html",
+    "https://www.cdc.gov/high-blood-pressure/prevention/"
+  ],
+  "disclosure": "Original conceptual illustrations and AI-assisted narration, not actual footage. Health episode is general education.",
+  "hashtags": "#HealthIn60 #Hypertension #BloodPressure #HeartHealth #PreventiveHealth #IN60Media #Shorts",
+  "scenes": [
+    {
+      "headline": "Feeling fine? Check your pressure",
+      "caption": "Hypertension often has no warning signs.",
+      "visual_label": "SILENT RISK",
+      "narration": "You can feel perfectly healthy and still have high blood pressure. That is why hypertension can go undetected for years. Let's look at what it does.",
+      "visual": "health_0.png",
+      "audio": "health_0.wav"
+    },
+    {
+      "headline": "Pressure on your arteries",
+      "caption": "Persistently high pressure can harm blood vessels.",
+      "visual_label": "BLOOD VESSELS",
+      "narration": "Blood pressure is the force of blood against your artery walls. When it stays too high, it can damage those vessels and strain your heart.",
+      "visual": "health_1.png",
+      "audio": "health_1.wav"
+    },
+    {
+      "headline": "The risks build over time",
+      "caption": "Heart disease, stroke and kidney disease.",
+      "visual_label": "ORGAN HEALTH",
+      "narration": "Over time, uncontrolled hypertension raises the risk of heart disease, stroke and kidney disease. Measuring your blood pressure is the only way to know whether it is high.",
+      "visual": "health_2.png",
+      "audio": "health_2.wav"
+    },
+    {
+      "headline": "Know your numbers",
+      "caption": "Regular checks, healthy habits and prescribed treatment.",
+      "visual_label": "TAKE ACTION",
+      "narration": "Regular checks, physical activity, less sodium and prescribed medication when needed can help manage it. Work with your healthcare team on a plan. Know your numbers. This is Health in Sixty.",
+      "visual": "health_3.png",
+      "audio": "health_3.wav"
+    }
+  ],
+  "source_verification": "2026-12-22",
+  "duration_seconds": 46.530355,
+  "technical_validation": {
+    "duration": 46.530355,
+    "width": 720,
+    "height": 1280,
+    "audio_channels": 2,
+    "mean_volume_db": -20.6,
+    "voice": "supplied narration",
+    "title": "High blood pressure: the silent danger",
+    "sources": [
+      "https://www.cdc.gov/high-blood-pressure/about/index.html",
+      "https://www.cdc.gov/high-blood-pressure/living-with/index.html",
+      "https://www.cdc.gov/high-blood-pressure/prevention/"
+    ]
+  },
+  "narration_model": "AI-assisted natural voice, Charon",
+  "production_notes": "Original branded intro with audio, conceptual illustrations with moving camera and readable scene captions; no actual event footage. No generative-video credits."
+}
