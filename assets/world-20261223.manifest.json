@@ -1,0 +1,22 @@
+{
+  "episode_id": "world-20261223",
+  "title": "World news briefing \u2014 December 23, 2026",
+  "date": "2026-12-23",
+  "sources": [
+    "https://www.reuters.com/world/europe/russia-launches-heavy-missile-attack-ukraine-hours-before-christmas-ceasefire-2026-12-23/",
+    "https://www.reuters.com/world/china/china-weighs-broader-rare-earth-export-curbs-showdown-over-us-chip-bill-sources-2026-12-23/",
+    "https://live.euronext.com/en/financial-news/portugal-puts-cyber-crisis-office-alert-ai-driven-attacks-surge",
+    "https://ca.finance.yahoo.com/news/spacex-aims-cap-starship-flight-100521517.html",
+    "https://www.spacex.com/launches/starship-flight-16/",
+    "https://uk.marketscreener.com/news/portugal-puts-cyber-crisis-office-on-alert-as-ai-driven-attacks-surge-ce7959dadd8df72d"
+  ],
+  "disclosure": "Original conceptual illustrations, not event footage; AI-assisted narration.",
+  "duration_seconds": 53.035319,
+  "source_reverified_at": "2026-12-26",
+  "technical_validation": {
+    "full_decode": "passed",
+    "dimensions": [
+      720
+    ]
+  }
+}

@@ -1,0 +1,22 @@
+{
+  "episode_id": "world-20261224",
+  "title": "WORLD IN 60 \u2014 Christmas Eve",
+  "date": "2026-12-24",
+  "sources": [
+    "https://www.reuters.com/world/europe/us-monitor-christmas-ceasefire-ukraine-kyiv-says-2026-12-24/",
+    "https://www.reuters.com/world/china/us-china-agree-6-month-extension-busan-trade-pact-2026-12-23/",
+    "https://www.un.org/en/desa-en/un-general-assembly-appoints-catherine-pollard-caretaker-secretary-general",
+    "https://apnews.com/article/33ce245cdd17082c8544603ff3b6232a",
+    "https://abcnews.com/International/wireStory/thousands-gather-christmas-bethlehem-cautious-hope-139163997",
+    "https://apnews.com/article/35c0c1d24eaae230333cc930de3d7061"
+  ],
+  "disclosure": "AI-generated original illustrations, not event footage; AI narration. Original branded intro; watermark restored locally.",
+  "duration_seconds": 55.0,
+  "source_reverified_at": "2026-12-26",
+  "technical_validation": {
+    "full_decode": "passed",
+    "dimensions": [
+      480
+    ]
+  }
+}

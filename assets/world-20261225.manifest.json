@@ -1,0 +1,23 @@
+{
+  "episode_id": "world-20261225",
+  "title": "WORLD IN 60 \u2014 Christmas Day 2026",
+  "date": "2026-12-25",
+  "sources": [
+    "https://apnews.com/article/4af28768a48ee51e052a2bcdfdc97d3e",
+    "https://www.reuters.com/world/europe/pope-leo-sounds-alarm-about-ai-christmas-sermon-2026-12-25/",
+    "https://www.reuters.com/world/europe/several-people-injured-strikes-ukraines-zaporizhzhia-authorities-say-2026-12-25/",
+    "https://apnews.com/article/b2d225c16d8643a3b0d788f915843cb0",
+    "https://www.reuters.com/world/trump-sign-chip-export-controls-into-law-soon-nbc-news-reports-2026-12-24/",
+    "https://www.reuters.com/world/africa/floods-kill-115-congos-capital-this-week-health-ministry-report-shows-2026-12-24/",
+    "https://apnews.com/article/91d8e043e8760a68902b659ddaf03b6e"
+  ],
+  "disclosure": "AI illustrations are not actual news footage; AI narration.",
+  "duration_seconds": 50.008,
+  "source_reverified_at": "2026-12-26",
+  "technical_validation": {
+    "full_decode": "passed",
+    "dimensions": [
+      720
+    ]
+  }
+}

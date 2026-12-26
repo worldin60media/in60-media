@@ -35,6 +35,9 @@ Read the actual current app.js catalog and compare stable IDs before publishing.
 Inspect the known public website directly; absence from search results is not a
 deployment failure. Add verified MP4, thumbnail, poster and source manifest as
 one atomic batch, then verify deployment and live asset availability.
+Whenever app.js changes, update the script's version query in index.html in the
+same commit so returning browsers load the new catalog. After deployment, open
+the live page, check its episode count and newest entry, and play a new video.
 
 Before social distribution, read Upload-Post list_users, get_history and pending
 jobs. A previous scheduled report can be stale: successful platform receipts are

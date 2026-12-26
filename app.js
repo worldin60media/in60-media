@@ -9,24 +9,256 @@ const series = [
   {name:'Mind',color:'#F472B6',text:'Psychology, thinking and human behavior.'}
 ];
 const videos = [
-{"id": "world-20261226", "category": "World", "title": "World news briefing — December 26", "description": "Four developments from Gaza, Nigeria, Kashmir and Myanmar. Source-attributed reporting and original editorial illustrations; AI-assisted narration.", "date": "Dec 26, 2026", "duration": "0:57", "lang": "English", "sources": ["https://www.reuters.com/world/middle-east/israeli-strikes-gaza-kill-eight-people-palestinian-officials-say-2026-12-26/", "https://www.reuters.com/world/africa/christmas-crowd-crush-kills-least-20-northern-nigeria-governor-says-2026-12-26/", "https://www.reuters.com/world/india/avalanche-falling-boulder-kill-seven-indian-kashmir-after-heavy-snowfall-2026-12-26/", "https://www.reuters.com/world/china/myanmars-military-backed-leader-visit-china-ahead-peace-conference-2026-12-26/"]},
-{"id": "science-20261226", "category": "Science", "title": "Why does the Moon change shape?", "description": "Reflected sunlight, changing perspective and a 29.5-day cycle. Original animated diagrams and AI-assisted narration.", "date": "Dec 26, 2026", "duration": "0:52", "lang": "English", "sources": ["https://science.nasa.gov/moon/moon-phases/"]},
-{"id": "africa-20261225", "category": "Africa", "title": "Africa’s Great Green Wall: more than trees", "description": "Land restoration and community resilience across the Sahel. The 2030 figures are targets, not completed achievements. Original illustrations and AI-assisted narration.", "date": "Dec 25, 2026", "duration": "0:58", "lang": "English", "sources": ["https://www.unccd.int/our-work/ggwi", "https://www.unccd.int/resources/publications/great-green-wall-implementation-status-and-way-ahead-2030", "https://www.fao.org/in-action/forest-landscape-restoration-mechanism/un-decade/world-restoration-flagships/great-green-wall/"]},
-{"id": "santa-origins", "category": "History", "title": "The origins of Santa Claus", "description": "From Saint Nicholas and Sinterklaas to poetry and illustration: how a Christmas tradition evolved. AI-assisted animated illustrations and narration.", "date": "Dec 24, 2026", "duration": "1:00", "lang": "English", "sources": ["https://www.history.com/articles/santa-claus", "https://www.coca-colacompany.com/about-us/history/haddon-sundblom-and-the-coca-cola-santas"], "extra": ["World"]},
-{"id": "tech-20261224", "category": "Tech", "title": "Passkeys: the future beyond passwords", "description": "How passkeys use a signed proof instead of a shared password, and why account recovery still matters. AI-assisted illustrations and narration.", "date": "Dec 24, 2026", "duration": "0:58", "lang": "English", "sources": ["https://fidoalliance.org/passkeys/", "https://support.google.com/accounts/answer/13548313?hl=en", "https://www.cisa.gov/sites/default/files/2024-12/guidance-mobile-communications-best-practices.pdf"]},
-{"id": "bbc-licence-fr", "category": "World", "title": "La redevance BBC : pourquoi fait-elle polémique ?", "description": "Édition du 22 décembre 2026 : règles de la TV Licence, débats et projet de réforme. Le tarif annoncé pour la réforme est distingué du tarif en vigueur. Illustrations et narration assistées par IA.", "date": "Dec 22, 2026", "duration": "2:00", "lang": "Français", "sources": ["https://www.gov.uk/find-licences/tv-licence", "https://www.tvlicensing.co.uk/do-you-need-a-licence/what-can-i-watch-without", "https://www.gov.uk/government/news/cost-of-tv-licence-fee-set-for-202627", "https://www.gov.uk/government/news/first-cut-to-licence-fee-in-history-brings-price-down-for-millions-of-households", "https://hansard.parliament.uk/commons/2026-12-09/debates/FA09A317-9170-4BA5-968E-8FCF883DCE67/BBCFunding"]},
- {"id":"world-20261222","category":"World","title":"World news briefing — Dec 22","description":"Four international developments: UN leadership, U.S.–South Korea talks, Nigeria–Niger crossings and Ukraine power cuts. Original illustrations and AI-assisted narration.","date":"Dec 22, 2026","duration":"0:50","lang":"English"},
- {"id":"health-20261222","category":"Health","title":"High blood pressure: the silent danger","description":"Why hypertension often goes unnoticed, its long-term risks and what can help manage it. General health education, not individual medical advice.","date":"Dec 22, 2026","duration":"0:47","lang":"English"},
- {id:'world-20261220',category:'World',title:'World news briefing — Dec 20',description:'Four international developments from Syria, France, the Middle East and Australia. Original illustrations and AI-assisted narration.',date:'Dec 20, 2026',duration:'0:58',lang:'English'},
- {id:'mind-20261220',category:'Mind',title:'Why we overthink when we care about someone',description:'Understand rumination, worry and how to separate facts from assumptions. General educational information, not diagnosis.',date:'Dec 20, 2026',duration:'0:53',lang:'English'},
- {id:'world-1219',category:'World',title:'World news briefing — Dec 19',description:'Four international developments covering North Korea, Lebanon, Gaza and France.',date:'Dec 19, 2026',duration:'0:47',lang:'English'},
- {id:'science-sun',category:'Science',title:'If the Sun disappeared, you wouldn’t know for 8 minutes',description:'A science thought experiment about light, gravity and Earth’s survival.',date:'Dec 19, 2026',duration:'0:50',lang:'English'},
- {id:'world-1218',category:'World',title:'World news briefing — Dec 18',description:'A quick roundup of international developments.',date:'Dec 18, 2026',duration:'0:49',lang:'English'},
- {id:'tech-ai',category:'Tech',title:'Is AI coming for your job?',description:'What AI exposure means for workers and the future of work.',date:'Dec 18, 2026',duration:'0:58',lang:'English'},
- {id:'oil-medicine',category:'Science',title:'From petroleum to medicine',description:'How petroleum-derived materials can play a role in pharmaceutical production.',date:'Dec 17, 2026',duration:'0:57',lang:'English'},
- {id:'money-creation',category:'Money',title:'Where does money come from?',description:'An illustrated explainer on banks, lending and money creation.',date:'Dec 17, 2026',duration:'0:48',lang:'English'},
- {id:'eco',category:'Africa',extra:['Money'],title:"L’ECO : une nouvelle monnaie africaine ?",description:'Les enjeux de la monnaie commune et de la souveraineté en Afrique de l’Ouest.',date:'Dec 16, 2026',duration:'1:40',lang:'Français'},
- {id:'world-1216',category:'World',title:'World news briefing — Dec 16',description:'A look back at the global news briefing from December 16.',date:'Dec 16, 2026',duration:'1:00',lang:'English'}
+  {
+    "id": "world-20261226",
+    "category": "World",
+    "title": "World news briefing — December 26",
+    "description": "Four developments from Gaza, Nigeria, Kashmir and Myanmar. Source-attributed reporting and original editorial illustrations; AI-assisted narration.",
+    "date": "Dec 26, 2026",
+    "duration": "0:57",
+    "lang": "English",
+    "sources": [
+      "https://www.reuters.com/world/middle-east/israeli-strikes-gaza-kill-eight-people-palestinian-officials-say-2026-12-26/",
+      "https://www.reuters.com/world/africa/christmas-crowd-crush-kills-least-20-northern-nigeria-governor-says-2026-12-26/",
+      "https://www.reuters.com/world/india/avalanche-falling-boulder-kill-seven-indian-kashmir-after-heavy-snowfall-2026-12-26/",
+      "https://www.reuters.com/world/china/myanmars-military-backed-leader-visit-china-ahead-peace-conference-2026-12-26/"
+    ]
+  },
+  {
+    "id": "science-20261226",
+    "category": "Science",
+    "title": "Why does the Moon change shape?",
+    "description": "Reflected sunlight, changing perspective and a 29.5-day cycle. Original animated diagrams and AI-assisted narration.",
+    "date": "Dec 26, 2026",
+    "duration": "0:52",
+    "lang": "English",
+    "sources": [
+      "https://science.nasa.gov/moon/moon-phases/"
+    ]
+  },
+  {
+    "id": "world-20261225",
+    "category": "World",
+    "title": "World news briefing — December 25",
+    "description": "Christmas Day archive: Pope Leo’s appeal, disputed Ukraine ceasefire violations, US–China AI chip restrictions and Kinshasa flooding. AI-generated illustrations, not event footage.",
+    "date": "Dec 25, 2026",
+    "duration": "0:50",
+    "lang": "English",
+    "sources": [
+      "https://apnews.com/article/4af28768a48ee51e052a2bcdfdc97d3e",
+      "https://www.reuters.com/world/europe/pope-leo-sounds-alarm-about-ai-christmas-sermon-2026-12-25/",
+      "https://www.reuters.com/world/europe/several-people-injured-strikes-ukraines-zaporizhzhia-authorities-say-2026-12-25/",
+      "https://apnews.com/article/b2d225c16d8643a3b0d788f915843cb0",
+      "https://www.reuters.com/world/trump-sign-chip-export-controls-into-law-soon-nbc-news-reports-2026-12-24/",
+      "https://www.reuters.com/world/africa/floods-kill-115-congos-capital-this-week-health-ministry-report-shows-2026-12-24/",
+      "https://apnews.com/article/91d8e043e8760a68902b659ddaf03b6e"
+    ]
+  },
+  {
+    "id": "africa-20261225",
+    "category": "Africa",
+    "title": "Africa’s Great Green Wall: more than trees",
+    "description": "Land restoration and community resilience across the Sahel. The 2030 figures are targets, not completed achievements. Original illustrations and AI-assisted narration.",
+    "date": "Dec 25, 2026",
+    "duration": "0:58",
+    "lang": "English",
+    "sources": [
+      "https://www.unccd.int/our-work/ggwi",
+      "https://www.unccd.int/resources/publications/great-green-wall-implementation-status-and-way-ahead-2030",
+      "https://www.fao.org/in-action/forest-landscape-restoration-mechanism/un-decade/world-restoration-flagships/great-green-wall/"
+    ]
+  },
+  {
+    "id": "world-20261224",
+    "category": "World",
+    "title": "World news briefing — December 24",
+    "description": "Christmas Eve archive: Ukraine ceasefire, the US–China trade truce, UN caretaker leadership and Bethlehem celebrations. AI-generated illustrations, not event footage.",
+    "date": "Dec 24, 2026",
+    "duration": "0:55",
+    "lang": "English",
+    "sources": [
+      "https://www.reuters.com/world/europe/us-monitor-christmas-ceasefire-ukraine-kyiv-says-2026-12-24/",
+      "https://www.reuters.com/world/china/us-china-agree-6-month-extension-busan-trade-pact-2026-12-23/",
+      "https://www.un.org/en/desa-en/un-general-assembly-appoints-catherine-pollard-caretaker-secretary-general",
+      "https://apnews.com/article/33ce245cdd17082c8544603ff3b6232a",
+      "https://abcnews.com/International/wireStory/thousands-gather-christmas-bethlehem-cautious-hope-139163997",
+      "https://apnews.com/article/35c0c1d24eaae230333cc930de3d7061"
+    ]
+  },
+  {
+    "id": "santa-origins",
+    "category": "History",
+    "title": "The origins of Santa Claus",
+    "description": "From Saint Nicholas and Sinterklaas to poetry and illustration: how a Christmas tradition evolved. AI-assisted animated illustrations and narration.",
+    "date": "Dec 24, 2026",
+    "duration": "1:00",
+    "lang": "English",
+    "sources": [
+      "https://www.history.com/articles/santa-claus",
+      "https://www.coca-colacompany.com/about-us/history/haddon-sundblom-and-the-coca-cola-santas"
+    ],
+    "extra": [
+      "World"
+    ]
+  },
+  {
+    "id": "tech-20261224",
+    "category": "Tech",
+    "title": "Passkeys: the future beyond passwords",
+    "description": "How passkeys use a signed proof instead of a shared password, and why account recovery still matters. AI-assisted illustrations and narration.",
+    "date": "Dec 24, 2026",
+    "duration": "0:58",
+    "lang": "English",
+    "sources": [
+      "https://fidoalliance.org/passkeys/",
+      "https://support.google.com/accounts/answer/13548313?hl=en",
+      "https://www.cisa.gov/sites/default/files/2024-12/guidance-mobile-communications-best-practices.pdf"
+    ]
+  },
+  {
+    "id": "world-20261223",
+    "category": "World",
+    "title": "World news briefing — December 23",
+    "description": "Archive briefing: Ukraine ahead of the holiday ceasefire, China’s proposed mineral curbs, Portugal’s cyber alert and Starship recovery. Original illustrations and AI-assisted narration.",
+    "date": "Dec 23, 2026",
+    "duration": "0:53",
+    "lang": "English",
+    "sources": [
+      "https://www.reuters.com/world/europe/russia-launches-heavy-missile-attack-ukraine-hours-before-christmas-ceasefire-2026-12-23/",
+      "https://www.reuters.com/world/china/china-weighs-broader-rare-earth-export-curbs-showdown-over-us-chip-bill-sources-2026-12-23/",
+      "https://live.euronext.com/en/financial-news/portugal-puts-cyber-crisis-office-alert-ai-driven-attacks-surge",
+      "https://ca.finance.yahoo.com/news/spacex-aims-cap-starship-flight-100521517.html",
+      "https://www.spacex.com/launches/starship-flight-16/",
+      "https://uk.marketscreener.com/news/portugal-puts-cyber-crisis-office-on-alert-as-ai-driven-attacks-surge-ce7959dadd8df72d"
+    ]
+  },
+  {
+    "id": "bbc-licence-fr",
+    "category": "World",
+    "title": "La redevance BBC : pourquoi fait-elle polémique ?",
+    "description": "Édition du 22 décembre 2026 : règles de la TV Licence, débats et projet de réforme. Le tarif annoncé pour la réforme est distingué du tarif en vigueur. Illustrations et narration assistées par IA.",
+    "date": "Dec 22, 2026",
+    "duration": "2:00",
+    "lang": "Français",
+    "sources": [
+      "https://www.gov.uk/find-licences/tv-licence",
+      "https://www.tvlicensing.co.uk/do-you-need-a-licence/what-can-i-watch-without",
+      "https://www.gov.uk/government/news/cost-of-tv-licence-fee-set-for-202627",
+      "https://www.gov.uk/government/news/first-cut-to-licence-fee-in-history-brings-price-down-for-millions-of-households",
+      "https://hansard.parliament.uk/commons/2026-12-09/debates/FA09A317-9170-4BA5-968E-8FCF883DCE67/BBCFunding"
+    ]
+  },
+  {
+    "id": "world-20261222",
+    "category": "World",
+    "title": "World news briefing — Dec 22",
+    "description": "Four international developments: UN leadership, U.S.–South Korea talks, Nigeria–Niger crossings and Ukraine power cuts. Original illustrations and AI-assisted narration.",
+    "date": "Dec 22, 2026",
+    "duration": "0:50",
+    "lang": "English"
+  },
+  {
+    "id": "health-20261222",
+    "category": "Health",
+    "title": "High blood pressure: the silent danger",
+    "description": "Why hypertension often goes unnoticed, its long-term risks and what can help manage it. General health education, not individual medical advice.",
+    "date": "Dec 22, 2026",
+    "duration": "0:47",
+    "lang": "English"
+  },
+  {
+    "id": "world-20261220",
+    "category": "World",
+    "title": "World news briefing — Dec 20",
+    "description": "Four international developments from Syria, France, the Middle East and Australia. Original illustrations and AI-assisted narration.",
+    "date": "Dec 20, 2026",
+    "duration": "0:58",
+    "lang": "English"
+  },
+  {
+    "id": "mind-20261220",
+    "category": "Mind",
+    "title": "Why we overthink when we care about someone",
+    "description": "Understand rumination, worry and how to separate facts from assumptions. General educational information, not diagnosis.",
+    "date": "Dec 20, 2026",
+    "duration": "0:53",
+    "lang": "English"
+  },
+  {
+    "id": "world-1219",
+    "category": "World",
+    "title": "World news briefing — Dec 19",
+    "description": "Four international developments covering North Korea, Lebanon, Gaza and France.",
+    "date": "Dec 19, 2026",
+    "duration": "0:47",
+    "lang": "English"
+  },
+  {
+    "id": "science-sun",
+    "category": "Science",
+    "title": "If the Sun disappeared, you wouldn’t know for 8 minutes",
+    "description": "A science thought experiment about light, gravity and Earth’s survival.",
+    "date": "Dec 19, 2026",
+    "duration": "0:50",
+    "lang": "English"
+  },
+  {
+    "id": "world-1218",
+    "category": "World",
+    "title": "World news briefing — Dec 18",
+    "description": "A quick roundup of international developments.",
+    "date": "Dec 18, 2026",
+    "duration": "0:49",
+    "lang": "English"
+  },
+  {
+    "id": "tech-ai",
+    "category": "Tech",
+    "title": "Is AI coming for your job?",
+    "description": "What AI exposure means for workers and the future of work.",
+    "date": "Dec 18, 2026",
+    "duration": "0:58",
+    "lang": "English"
+  },
+  {
+    "id": "oil-medicine",
+    "category": "Science",
+    "title": "From petroleum to medicine",
+    "description": "How petroleum-derived materials can play a role in pharmaceutical production.",
+    "date": "Dec 17, 2026",
+    "duration": "0:57",
+    "lang": "English"
+  },
+  {
+    "id": "money-creation",
+    "category": "Money",
+    "title": "Where does money come from?",
+    "description": "An illustrated explainer on banks, lending and money creation.",
+    "date": "Dec 17, 2026",
+    "duration": "0:48",
+    "lang": "English"
+  },
+  {
+    "id": "eco",
+    "category": "Africa",
+    "extra": [
+      "Money"
+    ],
+    "title": "L’ECO : une nouvelle monnaie africaine ?",
+    "description": "Les enjeux de la monnaie commune et de la souveraineté en Afrique de l’Ouest.",
+    "date": "Dec 16, 2026",
+    "duration": "1:40",
+    "lang": "Français"
+  },
+  {
+    "id": "world-1216",
+    "category": "World",
+    "title": "World news briefing — Dec 16",
+    "description": "A look back at the global news briefing from December 16.",
+    "date": "Dec 16, 2026",
+    "duration": "1:00",
+    "lang": "English"
+  }
 ];
 const $ = id => document.getElementById(id);
 let active = 'All';
