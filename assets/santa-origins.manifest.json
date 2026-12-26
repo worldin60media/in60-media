@@ -1,0 +1,16 @@
+{
+  "episode_id": "santa-origins",
+  "title": "The origins of Santa Claus",
+  "sources": [
+    "https://www.history.com/articles/santa-claus",
+    "https://www.coca-colacompany.com/about-us/history/haddon-sundblom-and-the-coca-cola-santas"
+  ],
+  "duration_seconds": 60.0,
+  "language": "English",
+  "disclosure": "AI-assisted illustration and narration",
+  "technical_validation": {
+    "full_decode": "passed",
+    "width": 720,
+    "audio_channels": 1
+  }
+}

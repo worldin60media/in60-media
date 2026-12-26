@@ -1,0 +1,18 @@
+{
+  "episode_id": "world-20261226",
+  "title": "World news briefing — December 26",
+  "sources": [
+    "https://www.reuters.com/world/middle-east/israeli-strikes-gaza-kill-eight-people-palestinian-officials-say-2026-12-26/",
+    "https://www.reuters.com/world/africa/christmas-crowd-crush-kills-least-20-northern-nigeria-governor-says-2026-12-26/",
+    "https://www.reuters.com/world/india/avalanche-falling-boulder-kill-seven-indian-kashmir-after-heavy-snowfall-2026-12-26/",
+    "https://www.reuters.com/world/china/myanmars-military-backed-leader-visit-china-ahead-peace-conference-2026-12-26/"
+  ],
+  "duration_seconds": 57.042887,
+  "language": "English",
+  "disclosure": "AI-assisted illustration and narration",
+  "technical_validation": {
+    "full_decode": "passed",
+    "width": 720,
+    "audio_channels": 2
+  }
+}

@@ -98,7 +98,14 @@ def render(manifest_path,logo,intro,out,allow_local_tts):
             frames=math.ceil(dur*FPS);v=p/f'scene{i}.mp4'
             # Gentle animated pan/zoom, keeping title and watermark in safe margins.
             vf=f"scale=1440:2560,zoompan=z='1+0.018*on/{max(1,frames)}':x='iw/2-iw/zoom/2':y='ih/2-ih/zoom/2':d={frames}:s={W}x{H}:fps={FPS},setsar=1"
-            call(['-loop','1','-i',image,'-i',audio,'-vf',vf,'-af','apad','-t',f'{dur:.3f}','-c:v','libx264','-preset','veryfast','-crf','21','-pix_fmt','yuv420p','-c:a','aac','-ar','48000','-ac','2','-b:a','128k',v])
+            if s.get('visual_video'):
+                motion=base/s['visual_video']
+                if not motion.is_file(): raise ValueError('Missing animated visual: '+str(motion))
+                # Keep the logo and text stable while the topic-specific illustration moves.
+                graph=f'[1:v]scale=612:438,fps={FPS},setsar=1[visual];[0:v][visual]overlay=54:206:shortest=1,fade=t=in:d=0.18,format=yuv420p[video]'
+                call(['-loop','1','-i',image,'-stream_loop','-1','-i',motion,'-i',audio,'-filter_complex',graph,'-map','[video]','-map','2:a','-af','apad','-t',f'{dur:.3f}','-c:v','libx264','-preset','veryfast','-crf','21','-pix_fmt','yuv420p','-c:a','aac','-ar','48000','-ac','2','-b:a','128k',v])
+            else:
+                call(['-loop','1','-i',image,'-i',audio,'-vf',vf,'-af','apad','-t',f'{dur:.3f}','-c:v','libx264','-preset','veryfast','-crf','21','-pix_fmt','yuv420p','-c:a','aac','-ar','48000','-ac','2','-b:a','128k',v])
             clips.append(v)
             if i==0: Image.open(image).save(p/'thumbnail.webp','WEBP',quality=85)
         if not 45<=duration<=60: raise ValueError(f'Estimated {duration:.1f} seconds, revise narration to fit 45–60 seconds')
@@ -106,7 +113,7 @@ def render(manifest_path,logo,intro,out,allow_local_tts):
         final=p/'final.mp4';call(['-f','concat','-safe','0','-i',concat,'-c','copy','-movflags','+faststart',final])
         info=probe(final);vs=next(s for s in info['streams'] if s['codec_type']=='video');a=next(s for s in info['streams'] if s['codec_type']=='audio')
         duration=float(info['format']['duration'])
-        if not (45<=duration<=60 and vs['width']==W and vs['height']==H and vs['codec_name']=='h264' and a['codec_name']=='aac' and a['channels']==2): raise ValueError('Final video format validation failed')
+        if not (45<=duration<=60 and vs['width']==W and vs['height']==H and vs['codec_name']=='h264' and a['codec_name']=='aac' and a['channels']==2): raise ValueError(f'Final format validation failed: duration={duration:.3f}, video={vs["codec_name"]} {vs["width"]}x{vs["height"]}, audio={a["codec_name"]} channels={a["channels"]}')
         log=subprocess.run(['ffmpeg','-v','info','-i',str(final),'-vn','-af','volumedetect','-f','null','-'],capture_output=True,text=True,check=True).stderr
         mean=re.search(r'mean_volume: ([-\d.]+) dB',log)
         if not mean or float(mean.group(1)) < -35: raise ValueError('Audio is absent or too quiet')

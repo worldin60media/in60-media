@@ -1,0 +1,15 @@
+{
+  "episode_id": "science-20261226",
+  "title": "Why does the Moon change shape?",
+  "sources": [
+    "https://science.nasa.gov/moon/moon-phases/"
+  ],
+  "duration_seconds": 51.834554,
+  "language": "English",
+  "disclosure": "AI-assisted illustration and narration",
+  "technical_validation": {
+    "full_decode": "passed",
+    "width": 720,
+    "audio_channels": 2
+  }
+}

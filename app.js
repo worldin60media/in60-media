@@ -9,6 +9,12 @@ const series = [
   {name:'Mind',color:'#F472B6',text:'Psychology, thinking and human behavior.'}
 ];
 const videos = [
+{"id": "world-20261226", "category": "World", "title": "World news briefing — December 26", "description": "Four developments from Gaza, Nigeria, Kashmir and Myanmar. Source-attributed reporting and original editorial illustrations; AI-assisted narration.", "date": "Dec 26, 2026", "duration": "0:57", "lang": "English", "sources": ["https://www.reuters.com/world/middle-east/israeli-strikes-gaza-kill-eight-people-palestinian-officials-say-2026-12-26/", "https://www.reuters.com/world/africa/christmas-crowd-crush-kills-least-20-northern-nigeria-governor-says-2026-12-26/", "https://www.reuters.com/world/india/avalanche-falling-boulder-kill-seven-indian-kashmir-after-heavy-snowfall-2026-12-26/", "https://www.reuters.com/world/china/myanmars-military-backed-leader-visit-china-ahead-peace-conference-2026-12-26/"]},
+{"id": "science-20261226", "category": "Science", "title": "Why does the Moon change shape?", "description": "Reflected sunlight, changing perspective and a 29.5-day cycle. Original animated diagrams and AI-assisted narration.", "date": "Dec 26, 2026", "duration": "0:52", "lang": "English", "sources": ["https://science.nasa.gov/moon/moon-phases/"]},
+{"id": "africa-20261225", "category": "Africa", "title": "Africa’s Great Green Wall: more than trees", "description": "Land restoration and community resilience across the Sahel. The 2030 figures are targets, not completed achievements. Original illustrations and AI-assisted narration.", "date": "Dec 25, 2026", "duration": "0:58", "lang": "English", "sources": ["https://www.unccd.int/our-work/ggwi", "https://www.unccd.int/resources/publications/great-green-wall-implementation-status-and-way-ahead-2030", "https://www.fao.org/in-action/forest-landscape-restoration-mechanism/un-decade/world-restoration-flagships/great-green-wall/"]},
+{"id": "santa-origins", "category": "History", "title": "The origins of Santa Claus", "description": "From Saint Nicholas and Sinterklaas to poetry and illustration: how a Christmas tradition evolved. AI-assisted animated illustrations and narration.", "date": "Dec 24, 2026", "duration": "1:00", "lang": "English", "sources": ["https://www.history.com/articles/santa-claus", "https://www.coca-colacompany.com/about-us/history/haddon-sundblom-and-the-coca-cola-santas"], "extra": ["World"]},
+{"id": "tech-20261224", "category": "Tech", "title": "Passkeys: the future beyond passwords", "description": "How passkeys use a signed proof instead of a shared password, and why account recovery still matters. AI-assisted illustrations and narration.", "date": "Dec 24, 2026", "duration": "0:58", "lang": "English", "sources": ["https://fidoalliance.org/passkeys/", "https://support.google.com/accounts/answer/13548313?hl=en", "https://www.cisa.gov/sites/default/files/2024-12/guidance-mobile-communications-best-practices.pdf"]},
+{"id": "bbc-licence-fr", "category": "World", "title": "La redevance BBC : pourquoi fait-elle polémique ?", "description": "Édition du 22 décembre 2026 : règles de la TV Licence, débats et projet de réforme. Le tarif annoncé pour la réforme est distingué du tarif en vigueur. Illustrations et narration assistées par IA.", "date": "Dec 22, 2026", "duration": "2:00", "lang": "Français", "sources": ["https://www.gov.uk/find-licences/tv-licence", "https://www.tvlicensing.co.uk/do-you-need-a-licence/what-can-i-watch-without", "https://www.gov.uk/government/news/cost-of-tv-licence-fee-set-for-202627", "https://www.gov.uk/government/news/first-cut-to-licence-fee-in-history-brings-price-down-for-millions-of-households", "https://hansard.parliament.uk/commons/2026-12-09/debates/FA09A317-9170-4BA5-968E-8FCF883DCE67/BBCFunding"]},
  {"id":"world-20261222","category":"World","title":"World news briefing — Dec 22","description":"Four international developments: UN leadership, U.S.–South Korea talks, Nigeria–Niger crossings and Ukraine power cuts. Original illustrations and AI-assisted narration.","date":"Dec 22, 2026","duration":"0:50","lang":"English"},
  {"id":"health-20261222","category":"Health","title":"High blood pressure: the silent danger","description":"Why hypertension often goes unnoticed, its long-term risks and what can help manage it. General health education, not individual medical advice.","date":"Dec 22, 2026","duration":"0:47","lang":"English"},
  {id:'world-20261220',category:'World',title:'World news briefing — Dec 20',description:'Four international developments from Syria, France, the Middle East and Australia. Original illustrations and AI-assisted narration.',date:'Dec 20, 2026',duration:'0:58',lang:'English'},
@@ -58,6 +64,21 @@ function openVideo(id,updateHash=true) {
   $('player-series').textContent=v.category.toUpperCase()+' IN 60';
   $('player-title').textContent=v.title;
   $('player-description').textContent=v.description;
+  const sourceBox=$('player-sources');
+  if(sourceBox){
+    sourceBox.replaceChildren();
+    for(const value of v.sources||[]){
+      try{
+        const url=new URL(typeof value==='string'?value:value.url);
+        if(url.protocol!=='https:')continue;
+        const link=document.createElement('a');
+        link.href=url.href;link.target='_blank';link.rel='noopener noreferrer';
+        link.textContent=url.hostname.replace(/^www\./,'');
+        sourceBox.append(link,document.createTextNode(' '));
+      }catch{}
+    }
+    sourceBox.hidden=!sourceBox.childNodes.length;
+  }
   $('player-meta').textContent=v.date+' • '+v.duration+' • '+v.lang;
   $('player-status').textContent='';
   player.poster='assets/'+v.id+'-poster.webp';

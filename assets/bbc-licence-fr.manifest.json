@@ -1,0 +1,19 @@
+{
+  "episode_id": "bbc-licence-fr",
+  "title": "La redevance BBC : pourquoi fait-elle polémique ?",
+  "sources": [
+    "https://www.gov.uk/find-licences/tv-licence",
+    "https://www.tvlicensing.co.uk/do-you-need-a-licence/what-can-i-watch-without",
+    "https://www.gov.uk/government/news/cost-of-tv-licence-fee-set-for-202627",
+    "https://www.gov.uk/government/news/first-cut-to-licence-fee-in-history-brings-price-down-for-millions-of-households",
+    "https://hansard.parliament.uk/commons/2026-12-09/debates/FA09A317-9170-4BA5-968E-8FCF883DCE67/BBCFunding"
+  ],
+  "duration_seconds": 120.021333,
+  "language": "Français",
+  "disclosure": "AI-assisted illustration and narration",
+  "technical_validation": {
+    "full_decode": "passed",
+    "width": 720,
+    "audio_channels": 1
+  }
+}

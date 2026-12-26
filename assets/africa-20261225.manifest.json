@@ -1,0 +1,17 @@
+{
+  "episode_id": "africa-20261225",
+  "title": "Africa’s Great Green Wall: more than trees",
+  "sources": [
+    "https://www.unccd.int/our-work/ggwi",
+    "https://www.unccd.int/resources/publications/great-green-wall-implementation-status-and-way-ahead-2030",
+    "https://www.fao.org/in-action/forest-landscape-restoration-mechanism/un-decade/world-restoration-flagships/great-green-wall/"
+  ],
+  "duration_seconds": 58.207357,
+  "language": "English",
+  "disclosure": "AI-assisted illustration and narration",
+  "technical_validation": {
+    "full_decode": "passed",
+    "width": 720,
+    "audio_channels": 2
+  }
+}

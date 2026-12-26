@@ -1,0 +1,17 @@
+{
+  "episode_id": "tech-20261224",
+  "title": "Passkeys: the future beyond passwords",
+  "sources": [
+    "https://fidoalliance.org/passkeys/",
+    "https://support.google.com/accounts/answer/13548313?hl=en",
+    "https://www.cisa.gov/sites/default/files/2024-12/guidance-mobile-communications-best-practices.pdf"
+  ],
+  "duration_seconds": 58.0,
+  "language": "English",
+  "disclosure": "AI-assisted illustration and narration",
+  "technical_validation": {
+    "full_decode": "passed",
+    "width": 480,
+    "audio_channels": 2
+  }
+}
