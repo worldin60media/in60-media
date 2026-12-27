@@ -1,0 +1,17 @@
+{
+  "duration": 47.12,
+  "width": 720,
+  "height": 1280,
+  "audio_channels": 2,
+  "mean_volume_db": -20.0,
+  "voice": "supplied narration",
+  "title": "Before Giving Advice, Try Active Listening",
+  "sources": [
+    "https://stars.library.ucf.edu/scopus2010/9657/",
+    "https://ggia.berkeley.edu/practice/active_listening"
+  ],
+  "full_decode": "passed",
+  "captions": "Burned from verified timed transcription; misread name removed.",
+  "sha256": "5df8f28d0f126598dd431d49190442e5b2ef344a007121bab70ebaa50969d461",
+  "visual_review": "All four scenes sampled. Topic-specific animated diagrams and editorial illustrations, sourced brand watermark."
+}

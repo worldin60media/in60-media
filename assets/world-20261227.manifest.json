@@ -1,0 +1,114 @@
+{
+  "title": "December 27 World News: Cameroon, Serbia, Lebanon and Shipping",
+  "series": "World",
+  "date": "2026-12-27",
+  "episode_id": "world-20261227",
+  "language": "English",
+  "sources": [
+    "https://www.investing.com/news/world-news/at-least-21-dead-in-crowd-crush-at-rappers-concert-in-cameroon-5104201",
+    "https://www.aljazeera.com/news/2026/12/27/serbias-student-backed-saicic-projected-to-win-presidential-election",
+    "https://www.reuters.com/podcasts/israel-strikes-lebanon-serbian-elections-us-data-centers-2026-12-27/",
+    "https://apnews.com/article/mideast-israel-gaza-yemen-saudi-iran-27-december-2026-06b9ffa293c44917b64384025629e09f"
+  ],
+  "scenes": [
+    {
+      "headline": "Cameroon mourns concert victims",
+      "caption": "Yaoundé: at least 21 dead and 31 injured. Provisional government toll.",
+      "narration": "It's December twenty seventh. Four stories shaping our world. In Cameroon, at least twenty one people died in a crowd crush before a concert in Yaoundé. The prime minister's office says thirty one were injured. The toll is provisional.",
+      "kind": "stadium",
+      "audio": "audio0.wav",
+      "visual": "visual0.png",
+      "visual_video": "visual0.mp4",
+      "visual_label": "stadium"
+    },
+    {
+      "headline": "Serbia: projected election winner",
+      "caption": "Pollster Crta projects victory for student-backed Radomir Saičić. Final results pending.",
+      "narration": "In Serbia, pollster Crta projects a presidential victory. This is a projection, not a final official result.",
+      "kind": "ballot",
+      "audio": "audio1.wav",
+      "visual": "visual1.png",
+      "visual_video": "visual1.mp4",
+      "visual_label": "ballot"
+    },
+    {
+      "headline": "Lebanon: renewed Israeli strikes",
+      "caption": "Fresh attacks follow the killing of a senior Hezbollah commander.",
+      "narration": "Israel launched fresh strikes in eastern Lebanon after killing Hezbollah's military commander near Beirut, according to Reuters.",
+      "kind": "skyline",
+      "audio": "audio2.wav",
+      "visual": "visual2.png",
+      "visual_video": "visual2.mp4",
+      "visual_label": "skyline"
+    },
+    {
+      "headline": "Shipping attacks confirmed",
+      "caption": "UKMTO reports six vessel attacks in three days around the Strait of Hormuz.",
+      "narration": "And Britain's maritime monitoring agency confirmed six attacks on ships in three days around the Strait of Hormuz. Stay informed. This is World in Sixty.",
+      "kind": "ship",
+      "audio": "audio3.wav",
+      "visual": "visual3.png",
+      "visual_video": "visual3.mp4",
+      "visual_label": "ship"
+    }
+  ],
+  "disclosure": "Original animated editorial illustrations and AI-generated narration; not actual event footage.",
+  "narration_model": "Gemini 3.8 Flash-Lite TTS, Charon",
+  "audio_review": "Transcribed against script. Misread Serbian candidate name removed from audio; correct name is displayed in sourced caption. Paragraph cuts use verified pauses.",
+  "caption": "Four source-attributed global developments. Provisional casualty figures and election projection identified as such.",
+  "hashtags": [
+    "WorldIn60",
+    "IN60Media",
+    "WorldNews",
+    "Cameroon",
+    "Serbia",
+    "Lebanon",
+    "Shipping"
+  ],
+  "claims": [
+    {
+      "claim": "Yaoundé: at least 21 dead and 31 injured. Provisional government toll.",
+      "source": "https://www.investing.com/news/world-news/at-least-21-dead-in-crowd-crush-at-rappers-concert-in-cameroon-5104201"
+    },
+    {
+      "claim": "Pollster Crta projects victory for student-backed Radomir Saičić. Final results pending.",
+      "source": "https://www.aljazeera.com/news/2026/12/27/serbias-student-backed-saicic-projected-to-win-presidential-election"
+    },
+    {
+      "claim": "Fresh attacks follow the killing of a senior Hezbollah commander.",
+      "source": "https://www.reuters.com/podcasts/israel-strikes-lebanon-serbian-elections-us-data-centers-2026-12-27/"
+    },
+    {
+      "claim": "UKMTO reports six vessel attacks in three days around the Strait of Hormuz.",
+      "source": "https://apnews.com/article/mideast-israel-gaza-yemen-saudi-iran-27-december-2026-06b9ffa293c44917b64384025629e09f"
+    }
+  ],
+  "duration_seconds": 49.207683,
+  "video_file": "WORLD_IN_60_2026-12-27.mp4",
+  "technical_validation": {
+    "duration": 49.207683,
+    "width": 720,
+    "height": 1280,
+    "audio_channels": 2,
+    "mean_volume_db": -19.9,
+    "voice": "supplied narration",
+    "title": "December 27 World News: Cameroon, Serbia, Lebanon and Shipping",
+    "sources": [
+      "https://www.investing.com/news/world-news/at-least-21-dead-in-crowd-crush-at-rappers-concert-in-cameroon-5104201",
+      "https://www.aljazeera.com/news/2026/12/27/serbias-student-backed-saicic-projected-to-win-presidential-election",
+      "https://www.reuters.com/podcasts/israel-strikes-lebanon-serbian-elections-us-data-centers-2026-12-27/",
+      "https://apnews.com/article/mideast-israel-gaza-yemen-saudi-iran-27-december-2026-06b9ffa293c44917b64384025629e09f"
+    ],
+    "full_decode": "passed",
+    "captions": "Burned from verified timed transcription; misread name removed.",
+    "sha256": "10201ae58b100fc422a12e16eaf93d432e85b76e491483ecc82241bcdb10d0a9",
+    "visual_review": "All four scenes sampled. Topic-specific animated diagrams and editorial illustrations, sourced brand watermark."
+  },
+  "credits": {
+    "speech": 1,
+    "transcription": 5,
+    "video_generation": 0
+  },
+  "brand_assets": "Original saved vertical intro and transparent logo",
+  "caption_timing_validation": "Narration scene start positions checked by waveform correlation against final soundtrack; offsets within 0.1 second."
+}

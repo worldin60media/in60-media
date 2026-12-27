@@ -1,0 +1,19 @@
+{
+  "duration": 49.207683,
+  "width": 720,
+  "height": 1280,
+  "audio_channels": 2,
+  "mean_volume_db": -19.9,
+  "voice": "supplied narration",
+  "title": "December 27 World News: Cameroon, Serbia, Lebanon and Shipping",
+  "sources": [
+    "https://www.investing.com/news/world-news/at-least-21-dead-in-crowd-crush-at-rappers-concert-in-cameroon-5104201",
+    "https://www.aljazeera.com/news/2026/12/27/serbias-student-backed-saicic-projected-to-win-presidential-election",
+    "https://www.reuters.com/podcasts/israel-strikes-lebanon-serbian-elections-us-data-centers-2026-12-27/",
+    "https://apnews.com/article/mideast-israel-gaza-yemen-saudi-iran-27-december-2026-06b9ffa293c44917b64384025629e09f"
+  ],
+  "full_decode": "passed",
+  "captions": "Burned from verified timed transcription; misread name removed.",
+  "sha256": "10201ae58b100fc422a12e16eaf93d432e85b76e491483ecc82241bcdb10d0a9",
+  "visual_review": "All four scenes sampled. Topic-specific animated diagrams and editorial illustrations, sourced brand watermark."
+}

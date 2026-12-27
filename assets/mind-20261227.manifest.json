@@ -1,0 +1,101 @@
+{
+  "title": "Before Giving Advice, Try Active Listening",
+  "series": "Mind",
+  "date": "2026-12-27",
+  "episode_id": "mind-20261227",
+  "language": "English",
+  "sources": [
+    "https://stars.library.ucf.edu/scopus2010/9657/",
+    "https://ggia.berkeley.edu/practice/active_listening"
+  ],
+  "scenes": [
+    {
+      "headline": "Before advice, try listening",
+      "caption": "Three practical ways to help someone feel heard.",
+      "narration": "When someone shares a problem, do you rush to fix it? Try listening first. In one experiment with one hundred fifteen participants, active listening helped people feel more understood than advice or brief acknowledgments.",
+      "kind": "people",
+      "audio": "audio0.wav",
+      "visual": "visual0.png",
+      "visual_video": "visual0.mp4",
+      "visual_label": "people"
+    },
+    {
+      "headline": "1. Reflect what you heard",
+      "caption": "“It sounds like you felt left out. Have I understood?”",
+      "narration": "First, reflect the message in your own words. You could say, it sounds like you felt left out. Have I understood? Let them correct you.",
+      "kind": "reflect",
+      "audio": "audio1.wav",
+      "visual": "visual1.png",
+      "visual_video": "visual1.mp4",
+      "visual_label": "reflect"
+    },
+    {
+      "headline": "2. Ask, then give space",
+      "caption": "Use an open question. Leave room for the answer.",
+      "narration": "Second, ask an open question, such as, what was the hardest part? Then pause. Give the answer room instead of preparing your next response.",
+      "kind": "question",
+      "audio": "audio2.wav",
+      "visual": "visual2.png",
+      "visual_video": "visual2.mp4",
+      "visual_label": "question"
+    },
+    {
+      "headline": "3. Ask what support they want",
+      "caption": "“Would you like ideas, or would you like me to listen?”",
+      "narration": "Third, ask whether they want ideas or someone to listen. Advice can still help. Understanding comes first. Try one conversation today. This is Mind in Sixty.",
+      "kind": "choice",
+      "audio": "audio3.wav",
+      "visual": "visual3.png",
+      "visual_video": "visual3.mp4",
+      "visual_label": "choice"
+    }
+  ],
+  "disclosure": "Original animated editorial illustrations and AI-generated narration; not actual event footage.",
+  "narration_model": "Gemini 3.8 Flash-Lite TTS, Charon",
+  "audio_review": "Full narration transcription checked against script. Scene cuts use verified paragraph pauses. Playback tempo 0.92.",
+  "caption": "Try reflecting, asking open questions and checking whether someone wants advice. One study found active listening helped participants feel more understood; advice can still be useful.",
+  "hashtags": [
+    "MindIn60",
+    "IN60Media",
+    "ActiveListening",
+    "Communication",
+    "Relationships",
+    "Psychology"
+  ],
+  "claims": [
+    {
+      "claim": "In a 115-person experiment, active listening increased feeling understood versus advice or brief acknowledgments. Advice and active listening did not differ on conversational satisfaction.",
+      "source": "https://stars.library.ucf.edu/scopus2010/9657/"
+    },
+    {
+      "claim": "Practical listening techniques include paraphrasing, open questions and checking understanding.",
+      "source": "https://ggia.berkeley.edu/practice/active_listening"
+    }
+  ],
+  "duration_seconds": 47.12,
+  "video_file": "MIND_IN_60_2026-12-27_Active_Listening.mp4",
+  "technical_validation": {
+    "duration": 47.12,
+    "width": 720,
+    "height": 1280,
+    "audio_channels": 2,
+    "mean_volume_db": -20.0,
+    "voice": "supplied narration",
+    "title": "Before Giving Advice, Try Active Listening",
+    "sources": [
+      "https://stars.library.ucf.edu/scopus2010/9657/",
+      "https://ggia.berkeley.edu/practice/active_listening"
+    ],
+    "full_decode": "passed",
+    "captions": "Burned from verified timed transcription; misread name removed.",
+    "sha256": "5df8f28d0f126598dd431d49190442e5b2ef344a007121bab70ebaa50969d461",
+    "visual_review": "All four scenes sampled. Topic-specific animated diagrams and editorial illustrations, sourced brand watermark."
+  },
+  "credits": {
+    "speech": 1,
+    "transcription": 5,
+    "video_generation": 0
+  },
+  "brand_assets": "Original saved Mind logo, matching the website brand asset",
+  "caption_timing_validation": "Narration scene start positions checked by waveform correlation against final soundtrack; offsets within 0.1 second."
+}

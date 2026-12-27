@@ -9,6 +9,34 @@ const series = [
   {name:'Mind',color:'#F472B6',text:'Psychology, thinking and human behavior.'}
 ];
 const videos = [
+{
+  "id": "world-20261227",
+  "category": "World",
+  "title": "World news briefing — December 27",
+  "description": "Cameroon concert tragedy, Serbia election projection, renewed strikes in Lebanon and shipping attacks. Source-attributed reporting; AI-generated editorial illustrations and narration.",
+  "date": "Dec 27, 2026",
+  "duration": "0:49",
+  "lang": "English",
+  "sources": [
+    "https://www.investing.com/news/world-news/at-least-21-dead-in-crowd-crush-at-rappers-concert-in-cameroon-5104201",
+    "https://www.aljazeera.com/news/2026/12/27/serbias-student-backed-saicic-projected-to-win-presidential-election",
+    "https://www.reuters.com/podcasts/israel-strikes-lebanon-serbian-elections-us-data-centers-2026-12-27/",
+    "https://apnews.com/article/mideast-israel-gaza-yemen-saudi-iran-27-december-2026-06b9ffa293c44917b64384025629e09f"
+  ]
+},
+{
+  "id": "mind-20261227",
+  "category": "Mind",
+  "title": "Before giving advice, try active listening",
+  "description": "Three practical communication habits: reflect, ask open questions and check what support someone wants. Original animated illustrations and AI narration.",
+  "date": "Dec 27, 2026",
+  "duration": "0:47",
+  "lang": "English",
+  "sources": [
+    "https://stars.library.ucf.edu/scopus2010/9657/",
+    "https://ggia.berkeley.edu/practice/active_listening"
+  ]
+},
   {
     "id": "world-20261226",
     "category": "World",
