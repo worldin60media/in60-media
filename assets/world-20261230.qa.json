@@ -1,0 +1,21 @@
+{
+  "duration": 52.298096,
+  "width": 720,
+  "height": 1280,
+  "audio_channels": 2,
+  "mean_volume_db": -20.5,
+  "voice": "supplied narration",
+  "title": "World news briefing \u2014 December 30, 2026",
+  "sources": [
+    "https://www.investing.com/news/world-news/russian-air-attack-strikes-buildings-in-kyiv-mayor-says-5106894",
+    "https://www.reuters.com/world/americas/un-experts-condemn-us-military-strikes-cuba-2026-12-30/",
+    "https://www.reuters.com/world/russia-launches-around-55-missiles-350-drones-ukraine-zelenskiy-says-2026-12-30/",
+    "https://apnews.com/article/09d77cffc61021a46990db45742bf9c9"
+  ],
+  "full_decode": "passed",
+  "video_codec": "h264",
+  "audio_codec": "aac",
+  "sha256": "6228b44a86eeb13ac0423708786a1dd9b2c4c1f409476a40b614b48f38276b4d",
+  "visual_review": "Sampled five final video frames (2, 8, 20, 31 and 45 seconds); branding, title, captions and scene composition were reviewed.",
+  "audio_review": "AAC stereo, non-silent, full decode passed; scene cuts aligned at measured paragraph silences. No independent listening review."
+}

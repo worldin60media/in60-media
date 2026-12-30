@@ -1,0 +1,107 @@
+{
+  "id": "world-20261230",
+  "series": "World",
+  "date": "2026-12-30",
+  "title": "World news briefing \u2014 December 30, 2026",
+  "sources": [
+    "https://www.investing.com/news/world-news/russian-air-attack-strikes-buildings-in-kyiv-mayor-says-5106894",
+    "https://www.reuters.com/world/americas/un-experts-condemn-us-military-strikes-cuba-2026-12-30/",
+    "https://www.reuters.com/world/russia-launches-around-55-missiles-350-drones-ukraine-zelenskiy-says-2026-12-30/",
+    "https://apnews.com/article/09d77cffc61021a46990db45742bf9c9"
+  ],
+  "scenes": [
+    {
+      "headline": "700 prisoners exchanged",
+      "caption": "Russia and Ukraine each released 350 prisoners on Wednesday.",
+      "narration": "Today, December thirtieth: Russia and Ukraine exchanged three hundred and fifty prisoners each, Reuters reports. The releases are part of a broader agreement mediated by the United States.",
+      "visual_label": "POW EXCHANGE",
+      "visual": "scene0.png",
+      "visual_video": "scene0.mp4",
+      "audio": "scene0.wav",
+      "audio_source_boundaries": [
+        0,
+        11.695
+      ]
+    },
+    {
+      "headline": "UN experts condemn Cuba strikes",
+      "caption": "Washington cites self-defense; UN experts contest the justification.",
+      "narration": "In Cuba, independent United Nations experts condemned recent American strikes in Havana. Washington argued it faced a direct threat; the experts rejected that justification.",
+      "visual_label": "CUBA",
+      "visual": "scene1.png",
+      "visual_video": "scene1.mp4",
+      "audio": "scene1.wav",
+      "audio_source_boundaries": [
+        11.695,
+        22.935
+      ]
+    },
+    {
+      "headline": "Ukraine's winter power crisis",
+      "caption": "Energy, heating and water infrastructure hit ahead of a planned truce.",
+      "narration": "Meanwhile, Ukraine reported renewed attacks on its electricity, heat and water systems just before the planned New Year ceasefire. Many communities face a difficult winter.",
+      "visual_label": "POWER DISRUPTION",
+      "visual": "scene2.png",
+      "visual_video": "scene2.mp4",
+      "audio": "scene2.wav",
+      "audio_source_boundaries": [
+        22.935,
+        33.57
+      ]
+    },
+    {
+      "headline": "Greece's new social media rules",
+      "caption": "Under-15 account restrictions take effect January 1, 2027.",
+      "narration": "And Greece is preparing to restrict social media accounts for children under fifteen beginning January first. Platforms must verify ages. That's your World in Sixty.",
+      "visual_label": "GREECE",
+      "visual": "scene3.png",
+      "visual_video": "scene3.mp4",
+      "audio": "scene3.wav",
+      "audio_source_boundaries": [
+        33.57,
+        44.24
+      ]
+    }
+  ],
+  "hashtags": [
+    "#WorldIn60",
+    "#IN60Media",
+    "#WorldNews",
+    "#Ukraine",
+    "#Cuba",
+    "#Greece",
+    "#Shorts"
+  ],
+  "disclosure": "Original schematic editorial illustrations and AI-assisted narration; not event footage.",
+  "video_file": "WORLD_IN_60_2026-12-30.mp4",
+  "production": {
+    "renderer": "production/render.py on main",
+    "narration_task_id": "70f5ea0a-d59c-497a-82da-8b7b4498a7cb",
+    "runway_credits": 1,
+    "video_generation_credits": 0,
+    "scene_audio_cut_method": "midpoint of verified long paragraph silences"
+  },
+  "technical_validation": {
+    "duration": 52.298096,
+    "width": 720,
+    "height": 1280,
+    "audio_channels": 2,
+    "mean_volume_db": -20.5,
+    "voice": "supplied narration",
+    "title": "World news briefing \u2014 December 30, 2026",
+    "sources": [
+      "https://www.investing.com/news/world-news/russian-air-attack-strikes-buildings-in-kyiv-mayor-says-5106894",
+      "https://www.reuters.com/world/americas/un-experts-condemn-us-military-strikes-cuba-2026-12-30/",
+      "https://www.reuters.com/world/russia-launches-around-55-missiles-350-drones-ukraine-zelenskiy-says-2026-12-30/",
+      "https://apnews.com/article/09d77cffc61021a46990db45742bf9c9"
+    ],
+    "full_decode": "passed",
+    "video_codec": "h264",
+    "audio_codec": "aac",
+    "sha256": "6228b44a86eeb13ac0423708786a1dd9b2c4c1f409476a40b614b48f38276b4d",
+    "visual_review": "Sampled five final video frames (2, 8, 20, 31 and 45 seconds); branding, title, captions and scene composition were reviewed.",
+    "audio_review": "AAC stereo, non-silent, full decode passed; scene cuts aligned at measured paragraph silences. No independent listening review."
+  },
+  "thumbnail": "WORLD_IN_60_2026-12-30.webp",
+  "publication_status": "not_published"
+}

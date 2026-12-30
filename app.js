@@ -10,6 +10,37 @@ const series = [
 ];
 const videos = [
 {
+  "id": "world-20261230",
+  "category": "World",
+  "title": "World news briefing — December 30, 2026",
+  "description": "A December 30 global briefing on the prisoner exchange, UN experts' response to Cuba strikes, Ukraine winter infrastructure and Greece's social media restrictions. Original editorial illustrations and AI narration.",
+  "date": "Dec 30, 2026",
+  "duration": "0:52",
+  "lang": "English",
+  "sources": [
+    "https://www.investing.com/news/world-news/russian-air-attack-strikes-buildings-in-kyiv-mayor-says-5106894",
+    "https://www.reuters.com/world/americas/un-experts-condemn-us-military-strikes-cuba-2026-12-30/",
+    "https://www.reuters.com/world/russia-launches-around-55-missiles-350-drones-ukraine-zelenskiy-says-2026-12-30/",
+    "https://apnews.com/article/09d77cffc61021a46990db45742bf9c9"
+  ]
+},
+{
+  "id": "history-20261230",
+  "category": "History",
+  "title": "The Railroad That Transformed America",
+  "description": "How the first transcontinental railroad shortened cross-country travel, the Pacific Railway Act, the Golden Spike and the impact on communities and Indigenous lands. Original illustrations and AI narration.",
+  "date": "Dec 30, 2026",
+  "duration": "0:50",
+  "lang": "English",
+  "sources": [
+    "https://www.archives.gov/milestone-documents/pacific-railway-act",
+    "https://www.nps.gov/articles/getaway-gosp.htm",
+    "https://guides.loc.gov/pacific-railway-act/introduction",
+    "https://guides.loc.gov/railroads/transcontinental-railroad",
+    "https://www.nps.gov/gosp/learn/historyculture/indigenous-people.htm"
+  ]
+},
+{
   "id": "world-20261227",
   "category": "World",
   "title": "World news briefing — December 27",

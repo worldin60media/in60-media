@@ -1,0 +1,22 @@
+{
+  "duration": 50.363985,
+  "width": 720,
+  "height": 1280,
+  "audio_channels": 2,
+  "mean_volume_db": -20.5,
+  "voice": "supplied narration",
+  "title": "The Railroad That Transformed America",
+  "sources": [
+    "https://www.archives.gov/milestone-documents/pacific-railway-act",
+    "https://www.nps.gov/articles/getaway-gosp.htm",
+    "https://guides.loc.gov/pacific-railway-act/introduction",
+    "https://guides.loc.gov/railroads/transcontinental-railroad",
+    "https://www.nps.gov/gosp/learn/historyculture/indigenous-people.htm"
+  ],
+  "full_decode": "passed",
+  "video_codec": "h264",
+  "audio_codec": "aac",
+  "sha256": "364d71e6acdc339158fb23f2a9d354b0aed93cf0c33bc4eb9d00a9aec015be9a",
+  "visual_review": "Sampled five final video frames (2, 8, 20, 31 and 45 seconds); branding, title, captions and scene composition were reviewed.",
+  "audio_review": "AAC stereo, non-silent, full decode passed; scene cuts aligned at measured paragraph silences. No independent listening review."
+}

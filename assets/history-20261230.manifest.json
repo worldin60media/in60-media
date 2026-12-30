@@ -1,0 +1,108 @@
+{
+  "id": "history-20261230",
+  "series": "History",
+  "date": "2026-12-30",
+  "title": "The Railroad That Transformed America",
+  "sources": [
+    "https://www.archives.gov/milestone-documents/pacific-railway-act",
+    "https://www.nps.gov/articles/getaway-gosp.htm",
+    "https://guides.loc.gov/pacific-railway-act/introduction",
+    "https://guides.loc.gov/railroads/transcontinental-railroad",
+    "https://www.nps.gov/gosp/learn/historyculture/indigenous-people.htm"
+  ],
+  "scenes": [
+    {
+      "headline": "From months to one week",
+      "caption": "The first transcontinental railroad changed travel across America.",
+      "narration": "Imagine crossing America in a wagon for four months, then being able to make that journey in about a week. The transcontinental railroad changed the scale of travel.",
+      "visual_label": "TRAVEL REVOLUTION",
+      "visual": "scene0.png",
+      "visual_video": "scene0.mp4",
+      "audio": "scene0.wav",
+      "audio_source_boundaries": [
+        0,
+        11.655
+      ]
+    },
+    {
+      "headline": "The 1862 Railway Act",
+      "caption": "Federal support opened the way for a continental rail link.",
+      "narration": "In eighteen sixty-two, President Abraham Lincoln signed the Pacific Railway Act, providing federal support to connect existing eastern rail lines with the Pacific coast.",
+      "visual_label": "1862",
+      "visual": "scene1.png",
+      "visual_video": "scene1.mp4",
+      "audio": "scene1.wav",
+      "audio_source_boundaries": [
+        11.655,
+        21.975
+      ]
+    },
+    {
+      "headline": "Two railroads meet in Utah",
+      "caption": "May 10, 1869: the ceremonial golden spike at Promontory Summit.",
+      "narration": "Thousands of workers, including many Chinese immigrants and workers from other backgrounds, laid tracks across mountains and plains. On May tenth, eighteen sixty-nine, the two railroads met in Utah.",
+      "visual_label": "GOLDEN SPIKE",
+      "visual": "scene2.png",
+      "visual_video": "scene2.mp4",
+      "audio": "scene2.wav",
+      "audio_source_boundaries": [
+        21.975,
+        35.003
+      ]
+    },
+    {
+      "headline": "A faster, connected continent",
+      "caption": "Cross-country trips became far shorter; communities and trade changed.",
+      "narration": "Goods, people and ideas could travel far faster, transforming communities and commerce. The railroad also accelerated expansion into Indigenous lands. History is never just one story.",
+      "visual_label": "LEGACY",
+      "visual": "scene3.png",
+      "visual_video": "scene3.mp4",
+      "audio": "scene3.wav",
+      "audio_source_boundaries": [
+        35.003,
+        48.92
+      ]
+    }
+  ],
+  "hashtags": [
+    "#HistoryIn60",
+    "#IN60Media",
+    "#AmericanHistory",
+    "#RailroadHistory",
+    "#GoldenSpike",
+    "#Shorts"
+  ],
+  "disclosure": "Original schematic illustrations and AI-assisted narration.",
+  "video_file": "HISTORY_IN_60_2026-12-30_Transcontinental_Railroad.mp4",
+  "production": {
+    "renderer": "production/render.py on main",
+    "narration_task_id": "338adc46-a5ed-4162-97db-9ffb7cda4696",
+    "runway_credits": 1,
+    "video_generation_credits": 0,
+    "scene_audio_cut_method": "midpoint of verified long paragraph silences"
+  },
+  "technical_validation": {
+    "duration": 50.363985,
+    "width": 720,
+    "height": 1280,
+    "audio_channels": 2,
+    "mean_volume_db": -20.5,
+    "voice": "supplied narration",
+    "title": "The Railroad That Transformed America",
+    "sources": [
+      "https://www.archives.gov/milestone-documents/pacific-railway-act",
+      "https://www.nps.gov/articles/getaway-gosp.htm",
+      "https://guides.loc.gov/pacific-railway-act/introduction",
+      "https://guides.loc.gov/railroads/transcontinental-railroad",
+      "https://www.nps.gov/gosp/learn/historyculture/indigenous-people.htm"
+    ],
+    "full_decode": "passed",
+    "video_codec": "h264",
+    "audio_codec": "aac",
+    "sha256": "364d71e6acdc339158fb23f2a9d354b0aed93cf0c33bc4eb9d00a9aec015be9a",
+    "visual_review": "Sampled five final video frames (2, 8, 20, 31 and 45 seconds); branding, title, captions and scene composition were reviewed.",
+    "audio_review": "AAC stereo, non-silent, full decode passed; scene cuts aligned at measured paragraph silences. No independent listening review."
+  },
+  "thumbnail": "HISTORY_IN_60_2026-12-30_Transcontinental_Railroad.webp",
+  "publication_status": "not_published"
+}
