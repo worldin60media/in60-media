@@ -10,6 +10,36 @@ const series = [
 ];
 const videos = [
 {
+  "id": "world-20270101",
+  "category": "World",
+  "title": "World news briefing — January 1, 2027",
+  "description": "New Year celebrations, Russia–Ukraine truce allegations, Taiwan and China’s New Year addresses, and Britain’s generational tobacco sales ban. Source-attributed editorial motion graphics and AI narration.",
+  "date": "Jan 1, 2027",
+  "duration": "0:50",
+  "lang": "English",
+  "sources": [
+    "https://www.reuters.com/world/china/world-welcome-2027-with-fireworks-hopes-peace-2026-12-31/",
+    "https://www.reuters.com/world/europe/russia-kills-six-violation-ceasefire-ukraine-says-2027-01-01/",
+    "https://apnews.com/article/fa20009cd3acf4046fdb10996effae67",
+    "https://www.reuters.com/business/healthcare-pharmaceuticals/britain-becomes-first-europe-enforce-generational-tobacco-sales-ban-2027-01-01/"
+  ]
+},
+{
+  "id": "africa-20270101",
+  "category": "Africa",
+  "title": "AfCFTA: Can Africa Build One Trading Market?",
+  "description": "What the African Continental Free Trade Area aims to achieve, why trading began in 2021, and why tariff schedules and rules of origin matter. Original motion diagrams and AI-assisted narration.",
+  "date": "Jan 1, 2027",
+  "duration": "0:49",
+  "lang": "English",
+  "sources": [
+    "https://opendata.pap.au.int/akn/aa-au/act/agreement/2018/african-continental-free-trade-area/eng%402018-03-21",
+    "https://www.eac.int/trade/international-trade/trade-agreements/african-continental-free-trade-area-afcfta-agreement",
+    "https://au.int/sites/default/files/newsevents/conceptnotes/39605-cn-concept_note_start_of_trading_english_1.pdf",
+    "https://www.kra.go.ke/helping-tax-payers/faqs/the-african-continental-free-trade-area-afcfta"
+  ]
+},
+{
   "id": "world-20261230",
   "category": "World",
   "title": "World news briefing — December 30, 2026",

@@ -1,0 +1,22 @@
+{
+  "duration": 50.344971,
+  "width": 720,
+  "height": 1280,
+  "audio_channels": 2,
+  "mean_volume_db": -19.6,
+  "voice": "supplied narration",
+  "title": "World news briefing — January 1, 2027",
+  "sources": [
+    "https://www.reuters.com/world/china/world-welcome-2027-with-fireworks-hopes-peace-2026-12-31/",
+    "https://www.reuters.com/world/europe/russia-kills-six-violation-ceasefire-ukraine-says-2027-01-01/",
+    "https://apnews.com/article/fa20009cd3acf4046fdb10996effae67",
+    "https://www.reuters.com/business/healthcare-pharmaceuticals/britain-becomes-first-europe-enforce-generational-tobacco-sales-ban-2027-01-01/"
+  ],
+  "video_codec": "h264",
+  "audio_codec": "aac",
+  "full_decode": "pass",
+  "visual_review": "pass; all four illustrated scenes reviewed",
+  "audio_validation": "non-silent supplied speech; section boundaries matched silence intervals; full direct listening not independently verified",
+  "sha256": "ad22f7b148b589bddbec15fb30bfdb9255ec4fde98b377dc8eaa3ca7c7792939",
+  "render_status": "complete"
+}

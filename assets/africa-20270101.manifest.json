@@ -1,0 +1,77 @@
+{
+  "id": "africa-20270101",
+  "series": "Africa",
+  "title": "AfCFTA: Can Africa Build One Trading Market?",
+  "date": "2027-01-01",
+  "description": "What the African Continental Free Trade Area aims to achieve, why trading began in 2021, and why tariff schedules and rules of origin matter. Original motion diagrams and AI-assisted narration.",
+  "caption": "What the African Continental Free Trade Area aims to achieve, why trading began in 2021, and why tariff schedules and rules of origin matter. Original motion diagrams and AI-assisted narration.",
+  "hashtags": [
+    "#AfricaIn60",
+    "#IN60Media",
+    "#AfCFTA",
+    "#AfricanTrade",
+    "#Africa",
+    "#Trade",
+    "#EconomicIntegration"
+  ],
+  "sources": [
+    "https://opendata.pap.au.int/akn/aa-au/act/agreement/2018/african-continental-free-trade-area/eng%402018-03-21",
+    "https://www.eac.int/trade/international-trade/trade-agreements/african-continental-free-trade-area-afcfta-agreement",
+    "https://au.int/sites/default/files/newsevents/conceptnotes/39605-cn-concept_note_start_of_trading_english_1.pdf",
+    "https://www.kra.go.ke/helping-tax-payers/faqs/the-african-continental-free-trade-area-afcfta"
+  ],
+  "scenes": [
+    {
+      "headline": "One African market?",
+      "caption": "The AfCFTA aims to make trade across Africa easier.",
+      "narration": "What if selling goods across African borders became easier? That is the ambition of the African Continental Free Trade Area, known as the Af C F T A.",
+      "visual": "a1.png",
+      "visual_video": "a1.mp4",
+      "audio": "audio1.wav"
+    },
+    {
+      "headline": "Trading began in 2021",
+      "caption": "Participating countries aim to phase down tariffs and other trade barriers.",
+      "narration": "Trading under the agreement officially began on January first, twenty twenty-one. It aims to gradually reduce import duties and other obstacles between participating countries, and open up trade in services.",
+      "visual": "a2.png",
+      "visual_video": "a2.mp4",
+      "audio": "audio2.wav"
+    },
+    {
+      "headline": "How businesses could benefit",
+      "caption": "Lower trade barriers can help producers reach new customers and supply chains.",
+      "narration": "Imagine a local manufacturer reaching customers in nearby countries. Easier customs processes and lower duties on qualifying goods could help businesses expand and create regional supply chains.",
+      "visual": "a3.png",
+      "visual_video": "a3.mp4",
+      "audio": "audio3.wav"
+    },
+    {
+      "headline": "Not every product is duty-free",
+      "caption": "Eligibility, rules of origin and implementation still matter.",
+      "narration": "But it does not make every product duty free overnight. Rules of origin, tariff schedules, and actual implementation matter. The agreement is a step toward stronger economic integration, not a finished single market.",
+      "visual": "a4.png",
+      "visual_video": "a4.mp4",
+      "audio": "audio4.wav"
+    }
+  ],
+  "disclosure": "Original animated editorial illustrations, not actual footage. AI-assisted narration.",
+  "voice": "Runway Charon / Gemini Flash-Lite TTS",
+  "voice_credit_cost": 1,
+  "audio_boundaries_seconds": [
+    0,
+    9.9,
+    22.05,
+    33.75,
+    47.48
+  ],
+  "duration_seconds": 48.921333,
+  "video_filename": "AFRICA_IN_60_2027-01-01_AfCFTA.mp4",
+  "thumbnail_filename": "AFRICA_IN_60_2027-01-01_AfCFTA.webp",
+  "qa_filename": "AFRICA_IN_60_2027-01-01_AfCFTA.qa.json",
+  "video_sha256": "b56b4f152662b7e5f94905b5087c80a4f97694e2f2c2f8af2e017cd91534a0d8",
+  "format": "720x1280 H.264/AAC MP4",
+  "render_method": "Existing local IN 60 animation renderer with topic-specific original motion graphics; Runway narration",
+  "render_status": "complete",
+  "publication_status": "ready",
+  "production_scene_asset_note": "Scene asset paths refer to intermediate files."
+}

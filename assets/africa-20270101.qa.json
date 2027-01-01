@@ -1,0 +1,22 @@
+{
+  "duration": 48.921333,
+  "width": 720,
+  "height": 1280,
+  "audio_channels": 2,
+  "mean_volume_db": -20.0,
+  "voice": "supplied narration",
+  "title": "AfCFTA: Can Africa Build One Trading Market?",
+  "sources": [
+    "https://opendata.pap.au.int/akn/aa-au/act/agreement/2018/african-continental-free-trade-area/eng%402018-03-21",
+    "https://www.eac.int/trade/international-trade/trade-agreements/african-continental-free-trade-area-afcfta-agreement",
+    "https://au.int/sites/default/files/newsevents/conceptnotes/39605-cn-concept_note_start_of_trading_english_1.pdf",
+    "https://www.kra.go.ke/helping-tax-payers/faqs/the-african-continental-free-trade-area-afcfta"
+  ],
+  "video_codec": "h264",
+  "audio_codec": "aac",
+  "full_decode": "pass",
+  "visual_review": "pass; all four illustrated scenes reviewed",
+  "audio_validation": "non-silent supplied speech; section boundaries matched silence intervals; full direct listening not independently verified",
+  "sha256": "b56b4f152662b7e5f94905b5087c80a4f97694e2f2c2f8af2e017cd91534a0d8",
+  "render_status": "complete"
+}

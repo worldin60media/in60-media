@@ -1,0 +1,77 @@
+{
+  "id": "world-20270101",
+  "series": "World",
+  "title": "World news briefing — January 1, 2027",
+  "date": "2027-01-01",
+  "description": "New Year celebrations, Russia–Ukraine truce allegations, Taiwan and China’s New Year addresses, and Britain’s generational tobacco sales ban. Source-attributed editorial motion graphics and AI narration.",
+  "caption": "New Year celebrations, Russia–Ukraine truce allegations, Taiwan and China’s New Year addresses, and Britain’s generational tobacco sales ban. Source-attributed editorial motion graphics and AI narration.",
+  "hashtags": [
+    "#WorldIn60",
+    "#IN60Media",
+    "#WorldNews",
+    "#NewYear2027",
+    "#Ukraine",
+    "#Taiwan",
+    "#Britain"
+  ],
+  "sources": [
+    "https://www.reuters.com/world/china/world-welcome-2027-with-fireworks-hopes-peace-2026-12-31/",
+    "https://www.reuters.com/world/europe/russia-kills-six-violation-ceasefire-ukraine-says-2027-01-01/",
+    "https://apnews.com/article/fa20009cd3acf4046fdb10996effae67",
+    "https://www.reuters.com/business/healthcare-pharmaceuticals/britain-becomes-first-europe-enforce-generational-tobacco-sales-ban-2027-01-01/"
+  ],
+  "scenes": [
+    {
+      "headline": "The world welcomes 2027",
+      "caption": "From Pacific islands to major cities, celebrations mark the start of the year.",
+      "narration": "Happy New Year. Celebrations swept across the world as twenty twenty-seven began, from the Pacific islands to fireworks in Sydney and European capitals.",
+      "visual": "w1.png",
+      "visual_video": "w1.mp4",
+      "audio": "audio1.wav"
+    },
+    {
+      "headline": "Ukraine and Russia trade allegations",
+      "caption": "Both sides claim violations of the holiday truce. Reuters could not independently verify the claims.",
+      "narration": "In Europe, Ukraine and Russia accused each other of violating a two-day New Year truce. Reuters could not independently verify either side's claims.",
+      "visual": "w2.png",
+      "visual_video": "w2.mp4",
+      "audio": "audio2.wav"
+    },
+    {
+      "headline": "Taiwan calls for peace",
+      "caption": "Taiwan’s president urges preserving the status quo; China’s leader calls for reunification.",
+      "narration": "In Asia, Taiwan's president Lai Ching-te called for peace and maintaining the status quo, a day after China's president Xi Jinping called for reunification.",
+      "visual": "w3.png",
+      "visual_video": "w3.mp4",
+      "audio": "audio3.wav"
+    },
+    {
+      "headline": "Britain’s new tobacco sales rule",
+      "caption": "A sales ban applies to people born on or after January 1, 2009.",
+      "narration": "And Britain introduced a generational tobacco sales ban. People born on or after January first, two thousand nine, cannot legally buy tobacco under the new rule. That's your world in sixty.",
+      "visual": "w4.png",
+      "visual_video": "w4.mp4",
+      "audio": "audio4.wav"
+    }
+  ],
+  "disclosure": "Original animated editorial illustrations, not actual footage. AI-assisted narration.",
+  "voice": "Runway Charon / Gemini Flash-Lite TTS",
+  "voice_credit_cost": 1,
+  "audio_boundaries_seconds": [
+    0,
+    10.21,
+    19.91,
+    30.3,
+    42.4
+  ],
+  "duration_seconds": 50.344971,
+  "video_filename": "WORLD_IN_60_2027-01-01.mp4",
+  "thumbnail_filename": "WORLD_IN_60_2027-01-01.webp",
+  "qa_filename": "WORLD_IN_60_2027-01-01.qa.json",
+  "video_sha256": "ad22f7b148b589bddbec15fb30bfdb9255ec4fde98b377dc8eaa3ca7c7792939",
+  "format": "720x1280 H.264/AAC MP4",
+  "render_method": "Existing local IN 60 animation renderer with topic-specific original motion graphics; Runway narration",
+  "render_status": "complete",
+  "publication_status": "ready",
+  "production_scene_asset_note": "Scene asset paths refer to intermediate files."
+}
